@@ -1,0 +1,3663 @@
+{
+  "namespace": "Microsoft.Azure.OpenAI",
+  "module": "Microsoft Azure OpenAI",
+  "outer": "Microsoft Azure",
+  "omitted": [
+    "accept"
+  ],
+  "records": [
+    "ErrorDetail"
+  ],
+  "types": {
+    "AzureCompletionsSamplingParams": "CompletionsSamplingParams",
+    "AzureContentFilterBlocklistResult": "ContentFilterBlocklistResult",
+    "AzureContentFilterCompletionTextSpan": "ContentFilterCompletionTextSpan",
+    "AzureContentFilterCompletionTextSpanDetectionResult": "ContentFilterCompletionTextSpanDetectionResult",
+    "AzureContentFilterCustomTopicResult": "ContentFilterCustomTopicResult",
+    "AzureContentFilterDetectionResult": "ContentFilterDetectionResult",
+    "AzureContentFilterForResponsesAPI": "ContentFilterForResponsesAPI",
+    "AzureContentFilterPersonallyIdentifiableInformationResult": "ContentFilterPersonallyIdentifiableInformationResult",
+    "AzureContentFilterResultForChoice": "ContentFilterResultForChoice",
+    "AzureContentFilterResultForPrompt": "ContentFilterResultForPrompt",
+    "AzureContentFilterResultOffsets": "ContentFilterResultOffsets",
+    "AzureContentFilterResultsForResponsesAPI": "ContentFilterResultsForResponsesAPI",
+    "AzureContentFilterSeverityResult": "ContentFilterSeverityResult",
+    "AzureFineTuneReinforcementMethod": "FineTuneReinforcementMethod",
+    "AzurePiiSubCategoryResult": "PiiSubCategoryResult",
+    "AzureResponsesSamplingParams": "ResponsesSamplingParams",
+    "AzureToolApprovalRequest": "ToolApprovalRequest",
+    "AzureToolApprovalResponse": "ToolApprovalResponse",
+    "AzureUserSecurityContext": "UserSecurityContext",
+    "OpenAI.Annotation": "Annotation",
+    "OpenAI.ApplyPatchCreateFileOperation": "ApplyPatchCreateFileOperation",
+    "OpenAI.ApplyPatchCreateFileOperationParam": "ApplyPatchCreateFileOperationParam",
+    "OpenAI.ApplyPatchDeleteFileOperation": "ApplyPatchDeleteFileOperation",
+    "OpenAI.ApplyPatchDeleteFileOperationParam": "ApplyPatchDeleteFileOperationParam",
+    "OpenAI.ApplyPatchFileOperation": "ApplyPatchFileOperation",
+    "OpenAI.ApplyPatchOperationParam": "ApplyPatchOperationParam",
+    "OpenAI.ApplyPatchToolParam": "ApplyPatchToolParam",
+    "OpenAI.ApplyPatchUpdateFileOperation": "ApplyPatchUpdateFileOperation",
+    "OpenAI.ApplyPatchUpdateFileOperationParam": "ApplyPatchUpdateFileOperationParam",
+    "OpenAI.ApproximateLocation": "ApproximateLocation",
+    "OpenAI.AssistantTool": "AssistantTool",
+    "OpenAI.AssistantToolsCode": "AssistantToolsCode",
+    "OpenAI.AssistantToolsFileSearch": "AssistantToolsFileSearch",
+    "OpenAI.AssistantToolsFileSearchFileSearch": "AssistantToolsFileSearchFileSearch",
+    "OpenAI.AssistantToolsFileSearchTypeOnly": "AssistantToolsFileSearchTypeOnly",
+    "OpenAI.AssistantToolsFunction": "AssistantToolsFunction",
+    "OpenAI.AssistantsApiResponseFormatOption": "AssistantsApiResponseFormatOption",
+    "OpenAI.AssistantsApiToolChoiceOption": "AssistantsApiToolChoiceOption",
+    "OpenAI.AssistantsNamedToolChoice": "AssistantsNamedToolChoice",
+    "OpenAI.AssistantsNamedToolChoiceFunction": "AssistantsNamedToolChoiceFunction",
+    "OpenAI.AudioTranscription": "AudioTranscription",
+    "OpenAI.AutoChunkingStrategyRequestParam": "AutoChunkingStrategyRequestParam",
+    "OpenAI.AutoCodeInterpreterToolParam": "AutoCodeInterpreterToolParam",
+    "OpenAI.Batch": "Batch",
+    "OpenAI.BatchError": "BatchError",
+    "OpenAI.BatchErrors": "BatchErrors",
+    "OpenAI.BatchRequestCounts": "BatchRequestCounts",
+    "OpenAI.BatchUsage": "BatchUsage",
+    "OpenAI.BatchUsageInputTokensDetails": "BatchUsageInputTokensDetails",
+    "OpenAI.BatchUsageOutputTokensDetails": "BatchUsageOutputTokensDetails",
+    "OpenAI.ChatCompletionAllowedTools": "ChatCompletionAllowedTools",
+    "OpenAI.ChatCompletionAllowedToolsChoice": "ChatCompletionAllowedToolsChoice",
+    "OpenAI.ChatCompletionFunctionCallOption": "ChatCompletionFunctionCallOption",
+    "OpenAI.ChatCompletionFunctions": "ChatCompletionFunctions",
+    "OpenAI.ChatCompletionMessageCustomToolCall": "ChatCompletionMessageCustomToolCall",
+    "OpenAI.ChatCompletionMessageCustomToolCallCustom": "ChatCompletionMessageCustomToolCallCustom",
+    "OpenAI.ChatCompletionMessageToolCall": "ChatCompletionMessageToolCall",
+    "OpenAI.ChatCompletionMessageToolCallChunk": "ChatCompletionMessageToolCallChunk",
+    "OpenAI.ChatCompletionMessageToolCallChunkFunction": "ChatCompletionMessageToolCallChunkFunction",
+    "OpenAI.ChatCompletionMessageToolCallFunction": "ChatCompletionMessageToolCallFunction",
+    "OpenAI.ChatCompletionNamedToolChoice": "ChatCompletionNamedToolChoice",
+    "OpenAI.ChatCompletionNamedToolChoiceCustom": "ChatCompletionNamedToolChoiceCustom",
+    "OpenAI.ChatCompletionNamedToolChoiceCustomCustom": "ChatCompletionNamedToolChoiceCustomCustom",
+    "OpenAI.ChatCompletionNamedToolChoiceFunction": "ChatCompletionNamedToolChoiceFunction",
+    "OpenAI.ChatCompletionRequestAssistantMessage": "ChatCompletionRequestAssistantMessage",
+    "OpenAI.ChatCompletionRequestAssistantMessageAudio": "ChatCompletionRequestAssistantMessageAudio",
+    "OpenAI.ChatCompletionRequestAssistantMessageContentPart": "ChatCompletionRequestAssistantMessageContentPart",
+    "OpenAI.ChatCompletionRequestAssistantMessageContentPartChatCompletionRequestMessageContentPartText": "ChatCompletionRequestAssistantMessageContentPartChatCompletionRequestMessageContentPartText",
+    "OpenAI.ChatCompletionRequestAssistantMessageFunctionCall": "ChatCompletionRequestAssistantMessageFunctionCall",
+    "OpenAI.ChatCompletionRequestDeveloperMessage": "ChatCompletionRequestDeveloperMessage",
+    "OpenAI.ChatCompletionRequestFunctionMessage": "ChatCompletionRequestFunctionMessage",
+    "OpenAI.ChatCompletionRequestMessage": "ChatCompletionRequestMessage",
+    "OpenAI.ChatCompletionRequestMessageContentPartAudio": "ChatCompletionRequestMessageContentPartAudio",
+    "OpenAI.ChatCompletionRequestMessageContentPartAudioInputAudio": "ChatCompletionRequestMessageContentPartAudioInputAudio",
+    "OpenAI.ChatCompletionRequestMessageContentPartFile": "ChatCompletionRequestMessageContentPartFile",
+    "OpenAI.ChatCompletionRequestMessageContentPartFileFile": "ChatCompletionRequestMessageContentPartFileFile",
+    "OpenAI.ChatCompletionRequestMessageContentPartImage": "ChatCompletionRequestMessageContentPartImage",
+    "OpenAI.ChatCompletionRequestMessageContentPartImageImageUrl": "ChatCompletionRequestMessageContentPartImageImageUrl",
+    "OpenAI.ChatCompletionRequestMessageContentPartRefusal": "ChatCompletionRequestMessageContentPartRefusal",
+    "OpenAI.ChatCompletionRequestMessageContentPartText": "ChatCompletionRequestMessageContentPartText",
+    "OpenAI.ChatCompletionRequestSystemMessage": "ChatCompletionRequestSystemMessage",
+    "OpenAI.ChatCompletionRequestSystemMessageContentPart": "ChatCompletionRequestSystemMessageContentPart",
+    "OpenAI.ChatCompletionRequestToolMessage": "ChatCompletionRequestToolMessage",
+    "OpenAI.ChatCompletionRequestToolMessageContentPart": "ChatCompletionRequestToolMessageContentPart",
+    "OpenAI.ChatCompletionRequestUserMessage": "ChatCompletionRequestUserMessage",
+    "OpenAI.ChatCompletionRequestUserMessageContentPart": "ChatCompletionRequestUserMessageContentPart",
+    "OpenAI.ChatCompletionRequestUserMessageContentPartChatCompletionRequestMessageContentPartText": "ChatCompletionRequestUserMessageContentPartChatCompletionRequestMessageContentPartText",
+    "OpenAI.ChatCompletionResponseMessage": "ChatCompletionResponseMessage",
+    "OpenAI.ChatCompletionResponseMessageAnnotations": "ChatCompletionResponseMessageAnnotations",
+    "OpenAI.ChatCompletionResponseMessageAnnotationsUrlCitation": "ChatCompletionResponseMessageAnnotationsUrlCitation",
+    "OpenAI.ChatCompletionResponseMessageAudio": "ChatCompletionResponseMessageAudio",
+    "OpenAI.ChatCompletionResponseMessageFunctionCall": "ChatCompletionResponseMessageFunctionCall",
+    "OpenAI.ChatCompletionStreamOptions": "ChatCompletionStreamOptions",
+    "OpenAI.ChatCompletionStreamResponseDelta": "ChatCompletionStreamResponseDelta",
+    "OpenAI.ChatCompletionStreamResponseDeltaFunctionCall": "ChatCompletionStreamResponseDeltaFunctionCall",
+    "OpenAI.ChatCompletionTokenLogprob": "ChatCompletionTokenLogprob",
+    "OpenAI.ChatCompletionTokenLogprobTopLogprobs": "ChatCompletionTokenLogprobTopLogprobs",
+    "OpenAI.ChatCompletionTool": "ChatCompletionTool",
+    "OpenAI.ChatCompletionToolChoiceOption": "ChatCompletionToolChoiceOption",
+    "OpenAI.ChunkingStrategyRequestParam": "ChunkingStrategyRequestParam",
+    "OpenAI.ChunkingStrategyResponse": "ChunkingStrategyResponse",
+    "OpenAI.ClickParam": "ClickParam",
+    "OpenAI.CodeInterpreterOutputImage": "CodeInterpreterOutputImage",
+    "OpenAI.CodeInterpreterOutputLogs": "CodeInterpreterOutputLogs",
+    "OpenAI.CodeInterpreterTool": "CodeInterpreterTool",
+    "OpenAI.ComparisonFilter": "ComparisonFilter",
+    "OpenAI.CompletionUsage": "CompletionUsage",
+    "OpenAI.CompletionUsageCompletionTokensDetails": "CompletionUsageCompletionTokensDetails",
+    "OpenAI.CompletionUsagePromptTokensDetails": "CompletionUsagePromptTokensDetails",
+    "OpenAI.CompoundFilter": "CompoundFilter",
+    "OpenAI.ComputerAction": "ComputerAction",
+    "OpenAI.ComputerCallSafetyCheckParam": "ComputerCallSafetyCheckParam",
+    "OpenAI.ComputerScreenshotContent": "ComputerScreenshotContent",
+    "OpenAI.ComputerScreenshotImage": "ComputerScreenshotImage",
+    "OpenAI.ComputerTool": "ComputerTool",
+    "OpenAI.ComputerUsePreviewTool": "ComputerUsePreviewTool",
+    "OpenAI.ContainerAutoParam": "ContainerAutoParam",
+    "OpenAI.ContainerFileCitationBody": "ContainerFileCitationBody",
+    "OpenAI.ContainerFileListResource": "ContainerFileListResource",
+    "OpenAI.ContainerFileResource": "ContainerFileResource",
+    "OpenAI.ContainerListResource": "ContainerListResource",
+    "OpenAI.ContainerNetworkPolicyAllowlistParam": "ContainerNetworkPolicyAllowlistParam",
+    "OpenAI.ContainerNetworkPolicyDisabledParam": "ContainerNetworkPolicyDisabledParam",
+    "OpenAI.ContainerNetworkPolicyParam": "ContainerNetworkPolicyParam",
+    "OpenAI.ContainerReferenceResource": "ContainerReferenceResource",
+    "OpenAI.ContainerResource": "ContainerResource",
+    "OpenAI.ContainerResourceExpiresAfter": "ContainerResourceExpiresAfter",
+    "OpenAI.ContainerSkill": "ContainerSkill",
+    "OpenAI.ContextManagementParam": "ContextManagementParam",
+    "OpenAI.ConversationItem": "ConversationItem",
+    "OpenAI.ConversationItemApplyPatchToolCall": "ConversationItemApplyPatchToolCall",
+    "OpenAI.ConversationItemApplyPatchToolCallOutput": "ConversationItemApplyPatchToolCallOutput",
+    "OpenAI.ConversationItemCodeInterpreterToolCall": "ConversationItemCodeInterpreterToolCall",
+    "OpenAI.ConversationItemCompactionBody": "ConversationItemCompactionBody",
+    "OpenAI.ConversationItemComputerToolCall": "ConversationItemComputerToolCall",
+    "OpenAI.ConversationItemComputerToolCallOutput": "ConversationItemComputerToolCallOutput",
+    "OpenAI.ConversationItemCustomToolCallOutputResource": "ConversationItemCustomToolCallOutputResource",
+    "OpenAI.ConversationItemCustomToolCallResource": "ConversationItemCustomToolCallResource",
+    "OpenAI.ConversationItemFileSearchToolCall": "ConversationItemFileSearchToolCall",
+    "OpenAI.ConversationItemFunctionShellCall": "ConversationItemFunctionShellCall",
+    "OpenAI.ConversationItemFunctionShellCallOutput": "ConversationItemFunctionShellCallOutput",
+    "OpenAI.ConversationItemFunctionToolCall": "ConversationItemFunctionToolCall",
+    "OpenAI.ConversationItemFunctionToolCallOutput": "ConversationItemFunctionToolCallOutput",
+    "OpenAI.ConversationItemImageGenToolCall": "ConversationItemImageGenToolCall",
+    "OpenAI.ConversationItemList": "ConversationItemList",
+    "OpenAI.ConversationItemLocalShellToolCall": "ConversationItemLocalShellToolCall",
+    "OpenAI.ConversationItemLocalShellToolCallOutput": "ConversationItemLocalShellToolCallOutput",
+    "OpenAI.ConversationItemMcpApprovalRequest": "ConversationItemMcpApprovalRequest",
+    "OpenAI.ConversationItemMcpApprovalResponseResource": "ConversationItemMcpApprovalResponseResource",
+    "OpenAI.ConversationItemMcpListTools": "ConversationItemMcpListTools",
+    "OpenAI.ConversationItemMcpToolCall": "ConversationItemMcpToolCall",
+    "OpenAI.ConversationItemMessage": "ConversationItemMessage",
+    "OpenAI.ConversationItemReasoningItem": "ConversationItemReasoningItem",
+    "OpenAI.ConversationItemToolSearchCall": "ConversationItemToolSearchCall",
+    "OpenAI.ConversationItemToolSearchOutput": "ConversationItemToolSearchOutput",
+    "OpenAI.ConversationItemWebSearchToolCall": "ConversationItemWebSearchToolCall",
+    "OpenAI.ConversationParam": "ConversationParam",
+    "OpenAI.ConversationReference": "ConversationReference",
+    "OpenAI.ConversationResource": "ConversationResource",
+    "OpenAI.CoordParam": "CoordParam",
+    "OpenAI.CreateChatCompletionRequestAudio": "CreateChatCompletionRequestAudio",
+    "OpenAI.CreateChatCompletionRequestResponseFormat": "CreateChatCompletionRequestResponseFormat",
+    "OpenAI.CreateChatCompletionRequestResponseFormatResponseFormatJsonObject": "CreateChatCompletionRequestResponseFormatResponseFormatJsonObject",
+    "OpenAI.CreateChatCompletionRequestResponseFormatResponseFormatText": "CreateChatCompletionRequestResponseFormatResponseFormatText",
+    "OpenAI.CreateChatCompletionResponseChoices": "CreateChatCompletionResponseChoices",
+    "OpenAI.CreateChatCompletionResponseChoicesLogprobs": "CreateChatCompletionResponseChoicesLogprobs",
+    "OpenAI.CreateChatCompletionStreamResponseChoices": "CreateChatCompletionStreamResponseChoices",
+    "OpenAI.CreateChatCompletionStreamResponseChoicesLogprobs": "CreateChatCompletionStreamResponseChoicesLogprobs",
+    "OpenAI.CreateCompletionResponseChoices": "CreateCompletionResponseChoices",
+    "OpenAI.CreateCompletionResponseChoicesLogprobs": "CreateCompletionResponseChoicesLogprobs",
+    "OpenAI.CreateContainerBodyExpiresAfter": "CreateContainerBodyExpiresAfter",
+    "OpenAI.CreateEmbeddingResponse": "CreateEmbeddingResponse",
+    "OpenAI.CreateEmbeddingResponseUsage": "CreateEmbeddingResponseUsage",
+    "OpenAI.CreateEvalCompletionsRunDataSource": "CreateEvalCompletionsRunDataSource",
+    "OpenAI.CreateEvalCompletionsRunDataSourceInputMessagesItemReference": "CreateEvalCompletionsRunDataSourceInputMessagesItemReference",
+    "OpenAI.CreateEvalCompletionsRunDataSourceInputMessagesTemplate": "CreateEvalCompletionsRunDataSourceInputMessagesTemplate",
+    "OpenAI.CreateEvalCustomDataSourceConfig": "CreateEvalCustomDataSourceConfig",
+    "OpenAI.CreateEvalItem": "CreateEvalItem",
+    "OpenAI.CreateEvalJsonlRunDataSource": "CreateEvalJsonlRunDataSource",
+    "OpenAI.CreateEvalLabelModelGrader": "CreateEvalLabelModelGrader",
+    "OpenAI.CreateEvalLogsDataSourceConfig": "CreateEvalLogsDataSourceConfig",
+    "OpenAI.CreateEvalResponsesRunDataSource": "CreateEvalResponsesRunDataSource",
+    "OpenAI.CreateEvalResponsesRunDataSourceInputMessagesItemReference": "CreateEvalResponsesRunDataSourceInputMessagesItemReference",
+    "OpenAI.CreateEvalResponsesRunDataSourceInputMessagesTemplate": "CreateEvalResponsesRunDataSourceInputMessagesTemplate",
+    "OpenAI.CreateEvalResponsesRunDataSourceSamplingParamsText": "CreateEvalResponsesRunDataSourceSamplingParamsText",
+    "OpenAI.CreateEvalStoredCompletionsDataSourceConfig": "CreateEvalStoredCompletionsDataSourceConfig",
+    "OpenAI.CreateFineTuningJobRequestHyperparameters": "CreateFineTuningJobRequestHyperparameters",
+    "OpenAI.CreateFineTuningJobRequestIntegrations": "CreateFineTuningJobRequestIntegrations",
+    "OpenAI.CreateFineTuningJobRequestIntegrationsWandb": "CreateFineTuningJobRequestIntegrationsWandb",
+    "OpenAI.CreateMessageRequest": "CreateMessageRequest",
+    "OpenAI.CreateMessageRequestAttachments": "CreateMessageRequestAttachments",
+    "OpenAI.CreateThreadAndRunRequestToolResources": "CreateThreadAndRunRequestToolResources",
+    "OpenAI.CreateThreadAndRunRequestToolResourcesCodeInterpreter": "CreateThreadAndRunRequestToolResourcesCodeInterpreter",
+    "OpenAI.CreateThreadAndRunRequestToolResourcesFileSearch": "CreateThreadAndRunRequestToolResourcesFileSearch",
+    "OpenAI.CreateThreadRequest": "CreateThreadRequest",
+    "OpenAI.CreateThreadRequestToolResources": "CreateThreadRequestToolResources",
+    "OpenAI.CreateThreadRequestToolResourcesCodeInterpreter": "CreateThreadRequestToolResourcesCodeInterpreter",
+    "OpenAI.CreateThreadRequestToolResourcesFileSearch": "CreateThreadRequestToolResourcesFileSearch",
+    "OpenAI.CreateThreadRequestToolResourcesFileSearchVectorStores": "CreateThreadRequestToolResourcesFileSearchVectorStores",
+    "OpenAI.CreateThreadRequestToolResourcesFileSearchVectorStoresChunkingStrategyAuto": "CreateThreadRequestToolResourcesFileSearchVectorStoresChunkingStrategyAuto",
+    "OpenAI.CreateThreadRequestToolResourcesFileSearchVectorStoresChunkingStrategyStatic": "CreateThreadRequestToolResourcesFileSearchVectorStoresChunkingStrategyStatic",
+    "OpenAI.CreateThreadRequestToolResourcesFileSearchVectorStoresChunkingStrategyStaticStatic": "CreateThreadRequestToolResourcesFileSearchVectorStoresChunkingStrategyStaticStatic",
+    "OpenAI.CreateVectorStoreFileRequest": "CreateVectorStoreFileRequest",
+    "OpenAI.CustomGrammarFormatParam": "CustomGrammarFormatParam",
+    "OpenAI.CustomTextFormatParam": "CustomTextFormatParam",
+    "OpenAI.CustomToolChatCompletions": "CustomToolChatCompletions",
+    "OpenAI.CustomToolChatCompletionsCustom": "CustomToolChatCompletionsCustom",
+    "OpenAI.CustomToolChatCompletionsCustomFormatGrammar": "CustomToolChatCompletionsCustomFormatGrammar",
+    "OpenAI.CustomToolChatCompletionsCustomFormatGrammarGrammar": "CustomToolChatCompletionsCustomFormatGrammarGrammar",
+    "OpenAI.CustomToolChatCompletionsCustomFormatText": "CustomToolChatCompletionsCustomFormatText",
+    "OpenAI.CustomToolParam": "CustomToolParam",
+    "OpenAI.CustomToolParamFormat": "CustomToolParamFormat",
+    "OpenAI.DeleteFileResponse": "DeleteFileResponse",
+    "OpenAI.DeleteFineTuningCheckpointPermissionResponse": "DeleteFineTuningCheckpointPermissionResponse",
+    "OpenAI.DeleteMessageResponse": "DeleteMessageResponse",
+    "OpenAI.DeleteModelResponse": "DeleteModelResponse",
+    "OpenAI.DeleteThreadResponse": "DeleteThreadResponse",
+    "OpenAI.DeleteVectorStoreFileResponse": "DeleteVectorStoreFileResponse",
+    "OpenAI.DeleteVectorStoreResponse": "DeleteVectorStoreResponse",
+    "OpenAI.DeletedConversationResource": "DeletedConversationResource",
+    "OpenAI.DoubleClickAction": "DoubleClickAction",
+    "OpenAI.DragParam": "DragParam",
+    "OpenAI.EasyInputMessage": "EasyInputMessage",
+    "OpenAI.Embedding": "Embedding",
+    "OpenAI.Eval": "Eval",
+    "OpenAI.EvalApiError": "EvalApiError",
+    "OpenAI.EvalCustomDataSourceConfig": "EvalCustomDataSourceConfig",
+    "OpenAI.EvalGraderPython": "EvalGraderPython",
+    "OpenAI.EvalGraderScoreModel": "EvalGraderScoreModel",
+    "OpenAI.EvalGraderScoreModelSamplingParams": "EvalGraderScoreModelSamplingParams",
+    "OpenAI.EvalGraderStringCheck": "EvalGraderStringCheck",
+    "OpenAI.EvalGraderTextSimilarity": "EvalGraderTextSimilarity",
+    "OpenAI.EvalItem": "EvalItem",
+    "OpenAI.EvalItemContent": "EvalItemContent",
+    "OpenAI.EvalItemContentItem": "EvalItemContentItem",
+    "OpenAI.EvalItemContentItemObject": "EvalItemContentItemObject",
+    "OpenAI.EvalItemContentItemObjectInputTextContent": "EvalItemContentItemObjectInputTextContent",
+    "OpenAI.EvalItemContentOutputText": "EvalItemContentOutputText",
+    "OpenAI.EvalItemInputImage": "EvalItemInputImage",
+    "OpenAI.EvalJsonlFileContentSource": "EvalJsonlFileContentSource",
+    "OpenAI.EvalJsonlFileContentSourceContent": "EvalJsonlFileContentSourceContent",
+    "OpenAI.EvalJsonlFileIdSource": "EvalJsonlFileIdSource",
+    "OpenAI.EvalList": "EvalList",
+    "OpenAI.EvalLogsDataSourceConfig": "EvalLogsDataSourceConfig",
+    "OpenAI.EvalResponsesSource": "EvalResponsesSource",
+    "OpenAI.EvalRun": "EvalRun",
+    "OpenAI.EvalRunList": "EvalRunList",
+    "OpenAI.EvalRunOutputItem": "EvalRunOutputItem",
+    "OpenAI.EvalRunOutputItemList": "EvalRunOutputItemList",
+    "OpenAI.EvalRunOutputItemResult": "EvalRunOutputItemResult",
+    "OpenAI.EvalRunOutputItemSample": "EvalRunOutputItemSample",
+    "OpenAI.EvalRunOutputItemSampleInput": "EvalRunOutputItemSampleInput",
+    "OpenAI.EvalRunOutputItemSampleOutput": "EvalRunOutputItemSampleOutput",
+    "OpenAI.EvalRunOutputItemSampleUsage": "EvalRunOutputItemSampleUsage",
+    "OpenAI.EvalRunPerModelUsage": "EvalRunPerModelUsage",
+    "OpenAI.EvalRunPerTestingCriteriaResults": "EvalRunPerTestingCriteriaResults",
+    "OpenAI.EvalRunResultCounts": "EvalRunResultCounts",
+    "OpenAI.EvalStoredCompletionsDataSourceConfig": "EvalStoredCompletionsDataSourceConfig",
+    "OpenAI.EvalStoredCompletionsSource": "EvalStoredCompletionsSource",
+    "OpenAI.FileCitationBody": "FileCitationBody",
+    "OpenAI.FilePath": "FilePath",
+    "OpenAI.FileSearchRankingOptions": "FileSearchRankingOptions",
+    "OpenAI.FileSearchTool": "FileSearchTool",
+    "OpenAI.FileSearchToolCallResults": "FileSearchToolCallResults",
+    "OpenAI.Filters": "Filters",
+    "OpenAI.FineTuneDPOHyperparameters": "FineTuneDPOHyperparameters",
+    "OpenAI.FineTuneDPOMethod": "FineTuneDPOMethod",
+    "OpenAI.FineTuneMethod": "FineTuneMethod",
+    "OpenAI.FineTuneReinforcementHyperparameters": "FineTuneReinforcementHyperparameters",
+    "OpenAI.FineTuneSupervisedHyperparameters": "FineTuneSupervisedHyperparameters",
+    "OpenAI.FineTuneSupervisedMethod": "FineTuneSupervisedMethod",
+    "OpenAI.FineTuningCheckpointPermission": "FineTuningCheckpointPermission",
+    "OpenAI.FineTuningIntegration": "FineTuningIntegration",
+    "OpenAI.FineTuningIntegrationWandb": "FineTuningIntegrationWandb",
+    "OpenAI.FineTuningJob": "FineTuningJob",
+    "OpenAI.FineTuningJobCheckpoint": "FineTuningJobCheckpoint",
+    "OpenAI.FineTuningJobCheckpointMetrics": "FineTuningJobCheckpointMetrics",
+    "OpenAI.FineTuningJobError": "FineTuningJobError",
+    "OpenAI.FineTuningJobEvent": "FineTuningJobEvent",
+    "OpenAI.FineTuningJobHyperparameters": "FineTuningJobHyperparameters",
+    "OpenAI.FunctionAndCustomToolCallOutput": "FunctionAndCustomToolCallOutput",
+    "OpenAI.FunctionAndCustomToolCallOutputInputFileContent": "FunctionAndCustomToolCallOutputInputFileContent",
+    "OpenAI.FunctionAndCustomToolCallOutputInputImageContent": "FunctionAndCustomToolCallOutputInputImageContent",
+    "OpenAI.FunctionAndCustomToolCallOutputInputTextContent": "FunctionAndCustomToolCallOutputInputTextContent",
+    "OpenAI.FunctionObject": "FunctionObject",
+    "OpenAI.FunctionShellAction": "FunctionShellAction",
+    "OpenAI.FunctionShellActionParam": "FunctionShellActionParam",
+    "OpenAI.FunctionShellCallEnvironment": "FunctionShellCallEnvironment",
+    "OpenAI.FunctionShellCallItemParamEnvironment": "FunctionShellCallItemParamEnvironment",
+    "OpenAI.FunctionShellCallItemParamEnvironmentContainerReferenceParam": "FunctionShellCallItemParamEnvironmentContainerReferenceParam",
+    "OpenAI.FunctionShellCallItemParamEnvironmentLocalEnvironmentParam": "FunctionShellCallItemParamEnvironmentLocalEnvironmentParam",
+    "OpenAI.FunctionShellCallOutputContent": "FunctionShellCallOutputContent",
+    "OpenAI.FunctionShellCallOutputContentParam": "FunctionShellCallOutputContentParam",
+    "OpenAI.FunctionShellCallOutputExitOutcome": "FunctionShellCallOutputExitOutcome",
+    "OpenAI.FunctionShellCallOutputExitOutcomeParam": "FunctionShellCallOutputExitOutcomeParam",
+    "OpenAI.FunctionShellCallOutputOutcome": "FunctionShellCallOutputOutcome",
+    "OpenAI.FunctionShellCallOutputOutcomeParam": "FunctionShellCallOutputOutcomeParam",
+    "OpenAI.FunctionShellCallOutputTimeoutOutcome": "FunctionShellCallOutputTimeoutOutcome",
+    "OpenAI.FunctionShellCallOutputTimeoutOutcomeParam": "FunctionShellCallOutputTimeoutOutcomeParam",
+    "OpenAI.FunctionShellToolParam": "FunctionShellToolParam",
+    "OpenAI.FunctionShellToolParamEnvironment": "FunctionShellToolParamEnvironment",
+    "OpenAI.FunctionShellToolParamEnvironmentContainerReferenceParam": "FunctionShellToolParamEnvironmentContainerReferenceParam",
+    "OpenAI.FunctionShellToolParamEnvironmentLocalEnvironmentParam": "FunctionShellToolParamEnvironmentLocalEnvironmentParam",
+    "OpenAI.FunctionTool": "FunctionTool",
+    "OpenAI.FunctionToolParam": "FunctionToolParam",
+    "OpenAI.GraderMulti": "GraderMulti",
+    "OpenAI.GraderPython": "GraderPython",
+    "OpenAI.GraderScoreModel": "GraderScoreModel",
+    "OpenAI.GraderStringCheck": "GraderStringCheck",
+    "OpenAI.GraderTextSimilarity": "GraderTextSimilarity",
+    "OpenAI.HybridSearchOptions": "HybridSearchOptions",
+    "OpenAI.ImageGenTool": "ImageGenTool",
+    "OpenAI.ImageGenToolInputImageMask": "ImageGenToolInputImageMask",
+    "OpenAI.IncludeEnum": "IncludeEnum",
+    "OpenAI.InlineSkillParam": "InlineSkillParam",
+    "OpenAI.InlineSkillSourceParam": "InlineSkillSourceParam",
+    "OpenAI.InputAudio": "InputAudio",
+    "OpenAI.InputAudioInputAudio": "InputAudioInputAudio",
+    "OpenAI.InputContent": "InputContent",
+    "OpenAI.InputContentInputFileContent": "InputContentInputFileContent",
+    "OpenAI.InputContentInputImageContent": "InputContentInputImageContent",
+    "OpenAI.InputContentInputTextContent": "InputContentInputTextContent",
+    "OpenAI.InputFileContentParam": "InputFileContentParam",
+    "OpenAI.InputImageContentParamAutoParam": "InputImageContentParamAutoParam",
+    "OpenAI.InputItem": "InputItem",
+    "OpenAI.InputItemApplyPatchToolCallItemParam": "InputItemApplyPatchToolCallItemParam",
+    "OpenAI.InputItemApplyPatchToolCallOutputItemParam": "InputItemApplyPatchToolCallOutputItemParam",
+    "OpenAI.InputItemCodeInterpreterToolCall": "InputItemCodeInterpreterToolCall",
+    "OpenAI.InputItemCompactionSummaryItemParam": "InputItemCompactionSummaryItemParam",
+    "OpenAI.InputItemComputerCallOutputItemParam": "InputItemComputerCallOutputItemParam",
+    "OpenAI.InputItemComputerToolCall": "InputItemComputerToolCall",
+    "OpenAI.InputItemCustomToolCall": "InputItemCustomToolCall",
+    "OpenAI.InputItemCustomToolCallOutput": "InputItemCustomToolCallOutput",
+    "OpenAI.InputItemFileSearchToolCall": "InputItemFileSearchToolCall",
+    "OpenAI.InputItemFunctionCallOutputItemParam": "InputItemFunctionCallOutputItemParam",
+    "OpenAI.InputItemFunctionShellCallItemParam": "InputItemFunctionShellCallItemParam",
+    "OpenAI.InputItemFunctionShellCallOutputItemParam": "InputItemFunctionShellCallOutputItemParam",
+    "OpenAI.InputItemFunctionToolCall": "InputItemFunctionToolCall",
+    "OpenAI.InputItemImageGenToolCall": "InputItemImageGenToolCall",
+    "OpenAI.InputItemLocalShellToolCall": "InputItemLocalShellToolCall",
+    "OpenAI.InputItemLocalShellToolCallOutput": "InputItemLocalShellToolCallOutput",
+    "OpenAI.InputItemMcpApprovalRequest": "InputItemMcpApprovalRequest",
+    "OpenAI.InputItemMcpApprovalResponse": "InputItemMcpApprovalResponse",
+    "OpenAI.InputItemMcpListTools": "InputItemMcpListTools",
+    "OpenAI.InputItemMcpToolCall": "InputItemMcpToolCall",
+    "OpenAI.InputItemOutputMessage": "InputItemOutputMessage",
+    "OpenAI.InputItemReasoningItem": "InputItemReasoningItem",
+    "OpenAI.InputItemToolSearchCallItemParam": "InputItemToolSearchCallItemParam",
+    "OpenAI.InputItemToolSearchOutputItemParam": "InputItemToolSearchOutputItemParam",
+    "OpenAI.InputItemWebSearchToolCall": "InputItemWebSearchToolCall",
+    "OpenAI.InputParam": "InputParam",
+    "OpenAI.InputTextContentParam": "InputTextContentParam",
+    "OpenAI.ItemReferenceParam": "ItemReferenceParam",
+    "OpenAI.ItemResource": "ItemResource",
+    "OpenAI.ItemResourceApplyPatchToolCall": "ItemResourceApplyPatchToolCall",
+    "OpenAI.ItemResourceApplyPatchToolCallOutput": "ItemResourceApplyPatchToolCallOutput",
+    "OpenAI.ItemResourceCodeInterpreterToolCall": "ItemResourceCodeInterpreterToolCall",
+    "OpenAI.ItemResourceCompactionBody": "ItemResourceCompactionBody",
+    "OpenAI.ItemResourceComputerToolCall": "ItemResourceComputerToolCall",
+    "OpenAI.ItemResourceComputerToolCallOutput": "ItemResourceComputerToolCallOutput",
+    "OpenAI.ItemResourceCustomToolCallOutputResource": "ItemResourceCustomToolCallOutputResource",
+    "OpenAI.ItemResourceCustomToolCallResource": "ItemResourceCustomToolCallResource",
+    "OpenAI.ItemResourceFileSearchToolCall": "ItemResourceFileSearchToolCall",
+    "OpenAI.ItemResourceFunctionShellCall": "ItemResourceFunctionShellCall",
+    "OpenAI.ItemResourceFunctionShellCallOutput": "ItemResourceFunctionShellCallOutput",
+    "OpenAI.ItemResourceFunctionToolCall": "ItemResourceFunctionToolCall",
+    "OpenAI.ItemResourceFunctionToolCallOutput": "ItemResourceFunctionToolCallOutput",
+    "OpenAI.ItemResourceImageGenToolCall": "ItemResourceImageGenToolCall",
+    "OpenAI.ItemResourceInputMessage": "ItemResourceInputMessage",
+    "OpenAI.ItemResourceLocalShellToolCall": "ItemResourceLocalShellToolCall",
+    "OpenAI.ItemResourceLocalShellToolCallOutput": "ItemResourceLocalShellToolCallOutput",
+    "OpenAI.ItemResourceMcpApprovalRequest": "ItemResourceMcpApprovalRequest",
+    "OpenAI.ItemResourceMcpApprovalResponseResource": "ItemResourceMcpApprovalResponseResource",
+    "OpenAI.ItemResourceMcpListTools": "ItemResourceMcpListTools",
+    "OpenAI.ItemResourceMcpToolCall": "ItemResourceMcpToolCall",
+    "OpenAI.ItemResourceOutputMessage": "ItemResourceOutputMessage",
+    "OpenAI.ItemResourceReasoningItem": "ItemResourceReasoningItem",
+    "OpenAI.ItemResourceToolSearchCall": "ItemResourceToolSearchCall",
+    "OpenAI.ItemResourceToolSearchOutput": "ItemResourceToolSearchOutput",
+    "OpenAI.ItemResourceWebSearchToolCall": "ItemResourceWebSearchToolCall",
+    "OpenAI.KeyPressAction": "KeyPressAction",
+    "OpenAI.ListBatchesResponse": "ListBatchesResponse",
+    "OpenAI.ListFilesResponse": "ListFilesResponse",
+    "OpenAI.ListFineTuningCheckpointPermissionResponse": "ListFineTuningCheckpointPermissionResponse",
+    "OpenAI.ListFineTuningJobCheckpointsResponse": "ListFineTuningJobCheckpointsResponse",
+    "OpenAI.ListFineTuningJobEventsResponse": "ListFineTuningJobEventsResponse",
+    "OpenAI.ListMessagesResponse": "ListMessagesResponse",
+    "OpenAI.ListModelsResponse": "ListModelsResponse",
+    "OpenAI.ListPaginatedFineTuningJobsResponse": "ListPaginatedFineTuningJobsResponse",
+    "OpenAI.ListRunStepsResponse": "ListRunStepsResponse",
+    "OpenAI.ListRunsResponse": "ListRunsResponse",
+    "OpenAI.ListVectorStoreFilesResponse": "ListVectorStoreFilesResponse",
+    "OpenAI.ListVectorStoresResponse": "ListVectorStoresResponse",
+    "OpenAI.LocalEnvironmentResource": "LocalEnvironmentResource",
+    "OpenAI.LocalShellExecAction": "LocalShellExecAction",
+    "OpenAI.LocalShellToolParam": "LocalShellToolParam",
+    "OpenAI.LocalSkillParam": "LocalSkillParam",
+    "OpenAI.LogProb": "LogProb",
+    "OpenAI.MCPListToolsTool": "MCPListToolsTool",
+    "OpenAI.MCPTool": "MCPTool",
+    "OpenAI.MCPToolFilter": "MCPToolFilter",
+    "OpenAI.MCPToolRequireApproval": "MCPToolRequireApproval",
+    "OpenAI.MessageContent": "MessageContent",
+    "OpenAI.MessageContentImageFileObject": "MessageContentImageFileObject",
+    "OpenAI.MessageContentImageFileObjectImageFile": "MessageContentImageFileObjectImageFile",
+    "OpenAI.MessageContentImageUrlObject": "MessageContentImageUrlObject",
+    "OpenAI.MessageContentImageUrlObjectImageUrl": "MessageContentImageUrlObjectImageUrl",
+    "OpenAI.MessageContentInputFileContent": "MessageContentInputFileContent",
+    "OpenAI.MessageContentInputImageContent": "MessageContentInputImageContent",
+    "OpenAI.MessageContentInputTextContent": "MessageContentInputTextContent",
+    "OpenAI.MessageContentOutputTextContent": "MessageContentOutputTextContent",
+    "OpenAI.MessageContentReasoningTextContent": "MessageContentReasoningTextContent",
+    "OpenAI.MessageContentRefusalContent": "MessageContentRefusalContent",
+    "OpenAI.MessageContentRefusalObject": "MessageContentRefusalObject",
+    "OpenAI.MessageContentTextAnnotationsFileCitationObject": "MessageContentTextAnnotationsFileCitationObject",
+    "OpenAI.MessageContentTextAnnotationsFileCitationObjectFileCitation": "MessageContentTextAnnotationsFileCitationObjectFileCitation",
+    "OpenAI.MessageContentTextAnnotationsFilePathObject": "MessageContentTextAnnotationsFilePathObject",
+    "OpenAI.MessageContentTextAnnotationsFilePathObjectFilePath": "MessageContentTextAnnotationsFilePathObjectFilePath",
+    "OpenAI.MessageContentTextObject": "MessageContentTextObject",
+    "OpenAI.MessageContentTextObjectText": "MessageContentTextObjectText",
+    "OpenAI.MessageObject": "MessageObject",
+    "OpenAI.MessageObjectAttachments": "MessageObjectAttachments",
+    "OpenAI.MessageObjectContent": "MessageObjectContent",
+    "OpenAI.MessageObjectIncompleteDetails": "MessageObjectIncompleteDetails",
+    "OpenAI.MessageRequestContentTextObject": "MessageRequestContentTextObject",
+    "OpenAI.Model": "Model",
+    "OpenAI.ModifyThreadRequestToolResources": "ModifyThreadRequestToolResources",
+    "OpenAI.ModifyThreadRequestToolResourcesCodeInterpreter": "ModifyThreadRequestToolResourcesCodeInterpreter",
+    "OpenAI.ModifyThreadRequestToolResourcesFileSearch": "ModifyThreadRequestToolResourcesFileSearch",
+    "OpenAI.MoveParam": "MoveParam",
+    "OpenAI.NamespaceToolParam": "NamespaceToolParam",
+    "OpenAI.OpenAIFile": "OpenAIFile",
+    "OpenAI.OtherChunkingStrategyResponseParam": "OtherChunkingStrategyResponseParam",
+    "OpenAI.OutputContent": "OutputContent",
+    "OpenAI.OutputContentOutputTextContent": "OutputContentOutputTextContent",
+    "OpenAI.OutputContentReasoningTextContent": "OutputContentReasoningTextContent",
+    "OpenAI.OutputContentRefusalContent": "OutputContentRefusalContent",
+    "OpenAI.OutputItem": "OutputItem",
+    "OpenAI.OutputItemApplyPatchToolCall": "OutputItemApplyPatchToolCall",
+    "OpenAI.OutputItemApplyPatchToolCallOutput": "OutputItemApplyPatchToolCallOutput",
+    "OpenAI.OutputItemCodeInterpreterToolCall": "OutputItemCodeInterpreterToolCall",
+    "OpenAI.OutputItemCompactionBody": "OutputItemCompactionBody",
+    "OpenAI.OutputItemComputerToolCall": "OutputItemComputerToolCall",
+    "OpenAI.OutputItemComputerToolCallOutput": "OutputItemComputerToolCallOutput",
+    "OpenAI.OutputItemCustomToolCallOutputResource": "OutputItemCustomToolCallOutputResource",
+    "OpenAI.OutputItemCustomToolCallResource": "OutputItemCustomToolCallResource",
+    "OpenAI.OutputItemFileSearchToolCall": "OutputItemFileSearchToolCall",
+    "OpenAI.OutputItemFunctionShellCall": "OutputItemFunctionShellCall",
+    "OpenAI.OutputItemFunctionShellCallOutput": "OutputItemFunctionShellCallOutput",
+    "OpenAI.OutputItemFunctionToolCall": "OutputItemFunctionToolCall",
+    "OpenAI.OutputItemFunctionToolCallOutput": "OutputItemFunctionToolCallOutput",
+    "OpenAI.OutputItemImageGenToolCall": "OutputItemImageGenToolCall",
+    "OpenAI.OutputItemLocalShellToolCall": "OutputItemLocalShellToolCall",
+    "OpenAI.OutputItemLocalShellToolCallOutput": "OutputItemLocalShellToolCallOutput",
+    "OpenAI.OutputItemMcpApprovalRequest": "OutputItemMcpApprovalRequest",
+    "OpenAI.OutputItemMcpApprovalResponseResource": "OutputItemMcpApprovalResponseResource",
+    "OpenAI.OutputItemMcpListTools": "OutputItemMcpListTools",
+    "OpenAI.OutputItemMcpToolCall": "OutputItemMcpToolCall",
+    "OpenAI.OutputItemOutputMessage": "OutputItemOutputMessage",
+    "OpenAI.OutputItemReasoningItem": "OutputItemReasoningItem",
+    "OpenAI.OutputItemToolSearchCall": "OutputItemToolSearchCall",
+    "OpenAI.OutputItemToolSearchOutput": "OutputItemToolSearchOutput",
+    "OpenAI.OutputItemWebSearchToolCall": "OutputItemWebSearchToolCall",
+    "OpenAI.OutputMessageContent": "OutputMessageContent",
+    "OpenAI.OutputMessageContentOutputTextContent": "OutputMessageContentOutputTextContent",
+    "OpenAI.OutputMessageContentRefusalContent": "OutputMessageContentRefusalContent",
+    "OpenAI.PredictionContent": "PredictionContent",
+    "OpenAI.Prompt": "Prompt",
+    "OpenAI.RankingOptions": "RankingOptions",
+    "OpenAI.RealtimeAudioFormats": "RealtimeAudioFormats",
+    "OpenAI.RealtimeAudioFormatsAudioPcm": "RealtimeAudioFormatsAudioPcm",
+    "OpenAI.RealtimeAudioFormatsAudioPcma": "RealtimeAudioFormatsAudioPcma",
+    "OpenAI.RealtimeAudioFormatsAudioPcmu": "RealtimeAudioFormatsAudioPcmu",
+    "OpenAI.RealtimeCreateClientSecretRequestExpiresAfter": "RealtimeCreateClientSecretRequestExpiresAfter",
+    "OpenAI.RealtimeCreateClientSecretResponse": "RealtimeCreateClientSecretResponse",
+    "OpenAI.RealtimeFunctionTool": "RealtimeFunctionTool",
+    "OpenAI.RealtimeMCPError": "RealtimeMCPError",
+    "OpenAI.RealtimeMCPHTTPError": "RealtimeMCPHTTPError",
+    "OpenAI.RealtimeMCPProtocolError": "RealtimeMCPProtocolError",
+    "OpenAI.RealtimeMCPToolExecutionError": "RealtimeMCPToolExecutionError",
+    "OpenAI.RealtimeReasoning": "RealtimeReasoning",
+    "OpenAI.RealtimeSessionCreateRequestClientSecret": "RealtimeSessionCreateRequestClientSecret",
+    "OpenAI.RealtimeSessionCreateRequestGA": "RealtimeSessionCreateRequestGA",
+    "OpenAI.RealtimeSessionCreateRequestGAAudio": "RealtimeSessionCreateRequestGAAudio",
+    "OpenAI.RealtimeSessionCreateRequestGAAudioInput": "RealtimeSessionCreateRequestGAAudioInput",
+    "OpenAI.RealtimeSessionCreateRequestGAAudioInputNoiseReduction": "RealtimeSessionCreateRequestGAAudioInputNoiseReduction",
+    "OpenAI.RealtimeSessionCreateRequestGAAudioOutput": "RealtimeSessionCreateRequestGAAudioOutput",
+    "OpenAI.RealtimeSessionCreateRequestGATracing": "RealtimeSessionCreateRequestGATracing",
+    "OpenAI.RealtimeSessionCreateRequestInputAudioTranscription": "RealtimeSessionCreateRequestInputAudioTranscription",
+    "OpenAI.RealtimeSessionCreateRequestTools": "RealtimeSessionCreateRequestTools",
+    "OpenAI.RealtimeSessionCreateRequestTurnDetection": "RealtimeSessionCreateRequestTurnDetection",
+    "OpenAI.RealtimeSessionCreateRequestUnion": "RealtimeSessionCreateRequestUnion",
+    "OpenAI.RealtimeSessionCreateResponse": "RealtimeSessionCreateResponse",
+    "OpenAI.RealtimeSessionCreateResponseAudio": "RealtimeSessionCreateResponseAudio",
+    "OpenAI.RealtimeSessionCreateResponseAudioInput": "RealtimeSessionCreateResponseAudioInput",
+    "OpenAI.RealtimeSessionCreateResponseAudioInputNoiseReduction": "RealtimeSessionCreateResponseAudioInputNoiseReduction",
+    "OpenAI.RealtimeSessionCreateResponseAudioInputTurnDetection": "RealtimeSessionCreateResponseAudioInputTurnDetection",
+    "OpenAI.RealtimeSessionCreateResponseAudioOutput": "RealtimeSessionCreateResponseAudioOutput",
+    "OpenAI.RealtimeSessionCreateResponseTurnDetection": "RealtimeSessionCreateResponseTurnDetection",
+    "OpenAI.RealtimeSessionCreateResponseUnion": "RealtimeSessionCreateResponseUnion",
+    "OpenAI.RealtimeTranscriptionSessionCreateRequestGA": "RealtimeTranscriptionSessionCreateRequestGA",
+    "OpenAI.RealtimeTranscriptionSessionCreateRequestGAAudio": "RealtimeTranscriptionSessionCreateRequestGAAudio",
+    "OpenAI.RealtimeTranscriptionSessionCreateRequestGAAudioInput": "RealtimeTranscriptionSessionCreateRequestGAAudioInput",
+    "OpenAI.RealtimeTranscriptionSessionCreateRequestGAAudioInputNoiseReduction": "RealtimeTranscriptionSessionCreateRequestGAAudioInputNoiseReduction",
+    "OpenAI.RealtimeTranscriptionSessionCreateRequestInputAudioNoiseReduction": "RealtimeTranscriptionSessionCreateRequestInputAudioNoiseReduction",
+    "OpenAI.RealtimeTranscriptionSessionCreateRequestTurnDetection": "RealtimeTranscriptionSessionCreateRequestTurnDetection",
+    "OpenAI.RealtimeTranscriptionSessionCreateResponse": "RealtimeTranscriptionSessionCreateResponse",
+    "OpenAI.RealtimeTranscriptionSessionCreateResponseClientSecret": "RealtimeTranscriptionSessionCreateResponseClientSecret",
+    "OpenAI.RealtimeTranscriptionSessionCreateResponseTurnDetection": "RealtimeTranscriptionSessionCreateResponseTurnDetection",
+    "OpenAI.RealtimeTruncation": "RealtimeTruncation",
+    "OpenAI.RealtimeTurnDetection": "RealtimeTurnDetection",
+    "OpenAI.RealtimeTurnDetectionSemanticVad": "RealtimeTurnDetectionSemanticVad",
+    "OpenAI.RealtimeTurnDetectionServerVad": "RealtimeTurnDetectionServerVad",
+    "OpenAI.Reasoning": "Reasoning",
+    "OpenAI.ReasoningTextContent": "ReasoningTextContent",
+    "OpenAI.Response": "Response",
+    "OpenAI.ResponseAudioDeltaEvent": "ResponseAudioDeltaEvent",
+    "OpenAI.ResponseAudioDoneEvent": "ResponseAudioDoneEvent",
+    "OpenAI.ResponseAudioTranscriptDeltaEvent": "ResponseAudioTranscriptDeltaEvent",
+    "OpenAI.ResponseAudioTranscriptDoneEvent": "ResponseAudioTranscriptDoneEvent",
+    "OpenAI.ResponseCodeInterpreterCallCodeDeltaEvent": "ResponseCodeInterpreterCallCodeDeltaEvent",
+    "OpenAI.ResponseCodeInterpreterCallCodeDoneEvent": "ResponseCodeInterpreterCallCodeDoneEvent",
+    "OpenAI.ResponseCodeInterpreterCallCompletedEvent": "ResponseCodeInterpreterCallCompletedEvent",
+    "OpenAI.ResponseCodeInterpreterCallInProgressEvent": "ResponseCodeInterpreterCallInProgressEvent",
+    "OpenAI.ResponseCodeInterpreterCallInterpretingEvent": "ResponseCodeInterpreterCallInterpretingEvent",
+    "OpenAI.ResponseCompletedEvent": "ResponseCompletedEvent",
+    "OpenAI.ResponseContentPartAddedEvent": "ResponseContentPartAddedEvent",
+    "OpenAI.ResponseContentPartDoneEvent": "ResponseContentPartDoneEvent",
+    "OpenAI.ResponseCreatedEvent": "ResponseCreatedEvent",
+    "OpenAI.ResponseCustomToolCallInputDeltaEvent": "ResponseCustomToolCallInputDeltaEvent",
+    "OpenAI.ResponseCustomToolCallInputDoneEvent": "ResponseCustomToolCallInputDoneEvent",
+    "OpenAI.ResponseError": "ResponseError",
+    "OpenAI.ResponseErrorEvent": "ResponseErrorEvent",
+    "OpenAI.ResponseFailedEvent": "ResponseFailedEvent",
+    "OpenAI.ResponseFileSearchCallCompletedEvent": "ResponseFileSearchCallCompletedEvent",
+    "OpenAI.ResponseFileSearchCallInProgressEvent": "ResponseFileSearchCallInProgressEvent",
+    "OpenAI.ResponseFileSearchCallSearchingEvent": "ResponseFileSearchCallSearchingEvent",
+    "OpenAI.ResponseFormatJsonObject": "ResponseFormatJsonObject",
+    "OpenAI.ResponseFormatJsonSchema": "ResponseFormatJsonSchema",
+    "OpenAI.ResponseFormatJsonSchemaJsonSchema": "ResponseFormatJsonSchemaJsonSchema",
+    "OpenAI.ResponseFormatText": "ResponseFormatText",
+    "OpenAI.ResponseFunctionCallArgumentsDeltaEvent": "ResponseFunctionCallArgumentsDeltaEvent",
+    "OpenAI.ResponseFunctionCallArgumentsDoneEvent": "ResponseFunctionCallArgumentsDoneEvent",
+    "OpenAI.ResponseImageGenCallCompletedEvent": "ResponseImageGenCallCompletedEvent",
+    "OpenAI.ResponseImageGenCallGeneratingEvent": "ResponseImageGenCallGeneratingEvent",
+    "OpenAI.ResponseImageGenCallInProgressEvent": "ResponseImageGenCallInProgressEvent",
+    "OpenAI.ResponseImageGenCallPartialImageEvent": "ResponseImageGenCallPartialImageEvent",
+    "OpenAI.ResponseInProgressEvent": "ResponseInProgressEvent",
+    "OpenAI.ResponseIncompleteDetails": "ResponseIncompleteDetails",
+    "OpenAI.ResponseIncompleteEvent": "ResponseIncompleteEvent",
+    "OpenAI.ResponseItemList": "ResponseItemList",
+    "OpenAI.ResponseLogProb": "ResponseLogProb",
+    "OpenAI.ResponseLogProbTopLogprobs": "ResponseLogProbTopLogprobs",
+    "OpenAI.ResponseMCPCallArgumentsDeltaEvent": "ResponseMCPCallArgumentsDeltaEvent",
+    "OpenAI.ResponseMCPCallArgumentsDoneEvent": "ResponseMCPCallArgumentsDoneEvent",
+    "OpenAI.ResponseMCPCallCompletedEvent": "ResponseMCPCallCompletedEvent",
+    "OpenAI.ResponseMCPCallFailedEvent": "ResponseMCPCallFailedEvent",
+    "OpenAI.ResponseMCPCallInProgressEvent": "ResponseMCPCallInProgressEvent",
+    "OpenAI.ResponseMCPListToolsCompletedEvent": "ResponseMCPListToolsCompletedEvent",
+    "OpenAI.ResponseMCPListToolsFailedEvent": "ResponseMCPListToolsFailedEvent",
+    "OpenAI.ResponseMCPListToolsInProgressEvent": "ResponseMCPListToolsInProgressEvent",
+    "OpenAI.ResponseOutputItemAddedEvent": "ResponseOutputItemAddedEvent",
+    "OpenAI.ResponseOutputItemDoneEvent": "ResponseOutputItemDoneEvent",
+    "OpenAI.ResponseOutputTextAnnotationAddedEvent": "ResponseOutputTextAnnotationAddedEvent",
+    "OpenAI.ResponseQueuedEvent": "ResponseQueuedEvent",
+    "OpenAI.ResponseReasoningSummaryPartAddedEvent": "ResponseReasoningSummaryPartAddedEvent",
+    "OpenAI.ResponseReasoningSummaryPartAddedEventPart": "ResponseReasoningSummaryPartAddedEventPart",
+    "OpenAI.ResponseReasoningSummaryPartDoneEvent": "ResponseReasoningSummaryPartDoneEvent",
+    "OpenAI.ResponseReasoningSummaryPartDoneEventPart": "ResponseReasoningSummaryPartDoneEventPart",
+    "OpenAI.ResponseReasoningSummaryTextDeltaEvent": "ResponseReasoningSummaryTextDeltaEvent",
+    "OpenAI.ResponseReasoningSummaryTextDoneEvent": "ResponseReasoningSummaryTextDoneEvent",
+    "OpenAI.ResponseReasoningTextDeltaEvent": "ResponseReasoningTextDeltaEvent",
+    "OpenAI.ResponseReasoningTextDoneEvent": "ResponseReasoningTextDoneEvent",
+    "OpenAI.ResponseRefusalDeltaEvent": "ResponseRefusalDeltaEvent",
+    "OpenAI.ResponseRefusalDoneEvent": "ResponseRefusalDoneEvent",
+    "OpenAI.ResponseStreamEvent": "ResponseStreamEvent",
+    "OpenAI.ResponseStreamOptions": "ResponseStreamOptions",
+    "OpenAI.ResponseTextDeltaEvent": "ResponseTextDeltaEvent",
+    "OpenAI.ResponseTextDoneEvent": "ResponseTextDoneEvent",
+    "OpenAI.ResponseTextParam": "ResponseTextParam",
+    "OpenAI.ResponseUsage": "ResponseUsage",
+    "OpenAI.ResponseUsageInputTokensDetails": "ResponseUsageInputTokensDetails",
+    "OpenAI.ResponseUsageOutputTokensDetails": "ResponseUsageOutputTokensDetails",
+    "OpenAI.ResponseWebSearchCallCompletedEvent": "ResponseWebSearchCallCompletedEvent",
+    "OpenAI.ResponseWebSearchCallInProgressEvent": "ResponseWebSearchCallInProgressEvent",
+    "OpenAI.ResponseWebSearchCallSearchingEvent": "ResponseWebSearchCallSearchingEvent",
+    "OpenAI.RunCompletionUsage": "RunCompletionUsage",
+    "OpenAI.RunGraderResponse": "RunGraderResponse",
+    "OpenAI.RunGraderResponseMetadata": "RunGraderResponseMetadata",
+    "OpenAI.RunGraderResponseMetadataErrors": "RunGraderResponseMetadataErrors",
+    "OpenAI.RunObject": "RunObject",
+    "OpenAI.RunObjectIncompleteDetails": "RunObjectIncompleteDetails",
+    "OpenAI.RunObjectLastError": "RunObjectLastError",
+    "OpenAI.RunObjectRequiredAction": "RunObjectRequiredAction",
+    "OpenAI.RunObjectRequiredActionSubmitToolOutputs": "RunObjectRequiredActionSubmitToolOutputs",
+    "OpenAI.RunStepCompletionUsage": "RunStepCompletionUsage",
+    "OpenAI.RunStepDetailsMessageCreationObject": "RunStepDetailsMessageCreationObject",
+    "OpenAI.RunStepDetailsMessageCreationObjectMessageCreation": "RunStepDetailsMessageCreationObjectMessageCreation",
+    "OpenAI.RunStepDetailsToolCall": "RunStepDetailsToolCall",
+    "OpenAI.RunStepDetailsToolCallsCodeObject": "RunStepDetailsToolCallsCodeObject",
+    "OpenAI.RunStepDetailsToolCallsCodeObjectCodeInterpreter": "RunStepDetailsToolCallsCodeObjectCodeInterpreter",
+    "OpenAI.RunStepDetailsToolCallsCodeOutputImageObject": "RunStepDetailsToolCallsCodeOutputImageObject",
+    "OpenAI.RunStepDetailsToolCallsCodeOutputImageObjectImage": "RunStepDetailsToolCallsCodeOutputImageObjectImage",
+    "OpenAI.RunStepDetailsToolCallsCodeOutputLogsObject": "RunStepDetailsToolCallsCodeOutputLogsObject",
+    "OpenAI.RunStepDetailsToolCallsFileSearchObject": "RunStepDetailsToolCallsFileSearchObject",
+    "OpenAI.RunStepDetailsToolCallsFileSearchRankingOptionsObject": "RunStepDetailsToolCallsFileSearchRankingOptionsObject",
+    "OpenAI.RunStepDetailsToolCallsFileSearchResultObject": "RunStepDetailsToolCallsFileSearchResultObject",
+    "OpenAI.RunStepDetailsToolCallsFileSearchResultObjectContent": "RunStepDetailsToolCallsFileSearchResultObjectContent",
+    "OpenAI.RunStepDetailsToolCallsFunctionObject": "RunStepDetailsToolCallsFunctionObject",
+    "OpenAI.RunStepDetailsToolCallsFunctionObjectFunction": "RunStepDetailsToolCallsFunctionObjectFunction",
+    "OpenAI.RunStepDetailsToolCallsObject": "RunStepDetailsToolCallsObject",
+    "OpenAI.RunStepObject": "RunStepObject",
+    "OpenAI.RunStepObjectLastError": "RunStepObjectLastError",
+    "OpenAI.RunToolCallObject": "RunToolCallObject",
+    "OpenAI.RunToolCallObjectFunction": "RunToolCallObjectFunction",
+    "OpenAI.ScreenshotParam": "ScreenshotParam",
+    "OpenAI.ScrollParam": "ScrollParam",
+    "OpenAI.SkillReferenceParam": "SkillReferenceParam",
+    "OpenAI.SpecificApplyPatchParam": "SpecificApplyPatchParam",
+    "OpenAI.SpecificFunctionShellParam": "SpecificFunctionShellParam",
+    "OpenAI.StaticChunkingStrategy": "StaticChunkingStrategy",
+    "OpenAI.StaticChunkingStrategyRequestParam": "StaticChunkingStrategyRequestParam",
+    "OpenAI.StaticChunkingStrategyResponseParam": "StaticChunkingStrategyResponseParam",
+    "OpenAI.StopConfiguration": "StopConfiguration",
+    "OpenAI.SubmitToolOutputsRunRequestToolOutputs": "SubmitToolOutputsRunRequestToolOutputs",
+    "OpenAI.SummaryTextContent": "SummaryTextContent",
+    "OpenAI.TextAnnotation": "TextAnnotation",
+    "OpenAI.TextContent": "TextContent",
+    "OpenAI.TextResponseFormatConfiguration": "TextResponseFormatConfiguration",
+    "OpenAI.TextResponseFormatConfigurationResponseFormatJsonObject": "TextResponseFormatConfigurationResponseFormatJsonObject",
+    "OpenAI.TextResponseFormatConfigurationResponseFormatText": "TextResponseFormatConfigurationResponseFormatText",
+    "OpenAI.TextResponseFormatJsonSchema": "TextResponseFormatJsonSchema",
+    "OpenAI.ThreadObject": "ThreadObject",
+    "OpenAI.ThreadObjectToolResources": "ThreadObjectToolResources",
+    "OpenAI.ThreadObjectToolResourcesCodeInterpreter": "ThreadObjectToolResourcesCodeInterpreter",
+    "OpenAI.ThreadObjectToolResourcesFileSearch": "ThreadObjectToolResourcesFileSearch",
+    "OpenAI.TokenLimits": "TokenLimits",
+    "OpenAI.Tool": "Tool",
+    "OpenAI.ToolChoiceAllowed": "ToolChoiceAllowed",
+    "OpenAI.ToolChoiceCodeInterpreter": "ToolChoiceCodeInterpreter",
+    "OpenAI.ToolChoiceComputer": "ToolChoiceComputer",
+    "OpenAI.ToolChoiceComputerUse": "ToolChoiceComputerUse",
+    "OpenAI.ToolChoiceComputerUsePreview": "ToolChoiceComputerUsePreview",
+    "OpenAI.ToolChoiceCustom": "ToolChoiceCustom",
+    "OpenAI.ToolChoiceFileSearch": "ToolChoiceFileSearch",
+    "OpenAI.ToolChoiceFunction": "ToolChoiceFunction",
+    "OpenAI.ToolChoiceImageGeneration": "ToolChoiceImageGeneration",
+    "OpenAI.ToolChoiceMCP": "ToolChoiceMCP",
+    "OpenAI.ToolChoiceParam": "ToolChoiceParam",
+    "OpenAI.ToolChoiceWebSearchPreview": "ToolChoiceWebSearchPreview",
+    "OpenAI.ToolChoiceWebSearchPreview20250311": "ToolChoiceWebSearchPreview20250311",
+    "OpenAI.ToolSearchToolParam": "ToolSearchToolParam",
+    "OpenAI.TopLogProb": "TopLogProb",
+    "OpenAI.TruncationObject": "TruncationObject",
+    "OpenAI.TypeParam": "TypeParam",
+    "OpenAI.UrlCitationBody": "UrlCitationBody",
+    "OpenAI.ValidateGraderResponse": "ValidateGraderResponse",
+    "OpenAI.VectorStoreExpirationAfter": "VectorStoreExpirationAfter",
+    "OpenAI.VectorStoreFileBatchObject": "VectorStoreFileBatchObject",
+    "OpenAI.VectorStoreFileBatchObjectFileCounts": "VectorStoreFileBatchObjectFileCounts",
+    "OpenAI.VectorStoreFileObject": "VectorStoreFileObject",
+    "OpenAI.VectorStoreFileObjectLastError": "VectorStoreFileObjectLastError",
+    "OpenAI.VectorStoreObject": "VectorStoreObject",
+    "OpenAI.VectorStoreObjectFileCounts": "VectorStoreObjectFileCounts",
+    "OpenAI.VectorStoreSearchRequestRankingOptions": "VectorStoreSearchRequestRankingOptions",
+    "OpenAI.VectorStoreSearchResultContentObject": "VectorStoreSearchResultContentObject",
+    "OpenAI.VectorStoreSearchResultItem": "VectorStoreSearchResultItem",
+    "OpenAI.VectorStoreSearchResultsPage": "VectorStoreSearchResultsPage",
+    "OpenAI.VoiceIdsOrCustomVoice": "VoiceIdsOrCustomVoice",
+    "OpenAI.VoiceIdsShared": "VoiceIdsShared",
+    "OpenAI.WaitParam": "WaitParam",
+    "OpenAI.WebSearchActionFind": "WebSearchActionFind",
+    "OpenAI.WebSearchActionOpenPage": "WebSearchActionOpenPage",
+    "OpenAI.WebSearchActionSearch": "WebSearchActionSearch",
+    "OpenAI.WebSearchActionSearchSources": "WebSearchActionSearchSources",
+    "OpenAI.WebSearchApproximateLocation": "WebSearchApproximateLocation",
+    "OpenAI.WebSearchPreviewTool": "WebSearchPreviewTool",
+    "OpenAI.WebSearchTool": "WebSearchTool",
+    "OpenAI.WebSearchToolFilters": "WebSearchToolFilters"
+  },
+  "streams": {
+    "POST /chat/completions": {
+      "end": "[DONE]"
+    },
+    "POST /completions": {
+      "end": "[DONE]"
+    },
+    "POST /responses": {
+      "end": {
+        "type": [
+          "response.completed",
+          "response.failed",
+          "response.incomplete"
+        ]
+      }
+    },
+    "GET /responses/{response_id}": {
+      "end": {
+        "type": [
+          "response.completed",
+          "response.failed",
+          "response.incomplete"
+        ]
+      }
+    }
+  },
+  "corrections": {
+    "paths": {
+      "/chat/completions": {
+        "post": {
+          "responses": {
+            "200": {
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "anyOf": null,
+                    "$ref": "#/components/schemas/CreateChatCompletionResponse"
+                  }
+                },
+                "text/event-stream": {
+                  "schema": {
+                    "$ref": "#/components/schemas/CreateChatCompletionStreamResponse"
+                  }
+                }
+              }
+            }
+          },
+          "parameters": null
+        }
+      },
+      "/completions": {
+        "post": {
+          "responses": {
+            "200": {
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": null,
+                    "required": null,
+                    "properties": null,
+                    "$ref": "#/components/schemas/CreateCompletionResponse"
+                  }
+                },
+                "text/event-stream": {
+                  "schema": {
+                    "$ref": "#/components/schemas/CreateCompletionResponse"
+                  }
+                }
+              }
+            }
+          },
+          "parameters": null
+        }
+      },
+      "/responses": {
+        "post": {
+          "responses": {
+            "200": {
+              "content": {
+                "text/event-stream": {
+                  "schema": {
+                    "$ref": "#/components/schemas/OpenAI.ResponseStreamEvent"
+                  }
+                }
+              }
+            }
+          },
+          "parameters": null
+        }
+      },
+      "/responses/{response_id}": {
+        "get": {
+          "responses": {
+            "200": {
+              "content": {
+                "text/event-stream": {
+                  "schema": {
+                    "$ref": "#/components/schemas/OpenAI.ResponseStreamEvent"
+                  }
+                }
+              }
+            }
+          },
+          "parameters": [
+            {
+              "name": "response_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "include[]",
+              "in": "query",
+              "required": false,
+              "description": "Additional fields to include in the response. See the include parameter for Response creation above for more information.",
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/OpenAI.IncludeEnum"
+                },
+                "default": []
+              }
+            },
+            {
+              "name": "stream",
+              "in": "query",
+              "required": false,
+              "description": "If set to true, the model response data will be streamed to the client as it is generated using server-sent events.",
+              "schema": {
+                "type": "boolean"
+              },
+              "explode": false
+            },
+            {
+              "name": "starting_after",
+              "in": "query",
+              "required": false,
+              "description": "The sequence number of the event after which to start streaming.",
+              "schema": {
+                "type": "integer",
+                "format": "int32"
+              },
+              "explode": false
+            },
+            {
+              "name": "include_obfuscation",
+              "in": "query",
+              "required": false,
+              "description": "When true, stream obfuscation will be enabled. Stream obfuscation adds random characters to an `obfuscation` field on streaming delta events to normalize payload sizes as a mitigation to certain side-channel attacks. These obfuscation fields are included by default, but add a small amount of overhead to the data stream. You can set `include_obfuscation` to false to optimize for bandwidth if you trust the network links between your application and the OpenAI API.",
+              "schema": {
+                "type": "boolean",
+                "default": true
+              },
+              "explode": false
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "response_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/files": {
+        "post": {
+          "requestBody": {
+            "content": {
+              "multipart/form-data": {
+                "encoding": {
+                  "expires_after": {
+                    "explode": true
+                  }
+                }
+              }
+            }
+          },
+          "parameters": null
+        },
+        "get": {
+          "x-lists": true,
+          "parameters": [
+            {
+              "name": "purpose",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "integer"
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/threads/{thread_id}/runs/{run_id}/steps": {
+        "get": {
+          "x-lists": true,
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "integer",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ],
+                "default": "desc"
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/threads/{thread_id}/runs": {
+        "get": {
+          "x-lists": true,
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "integer",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ],
+                "default": "desc"
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/threads/{thread_id}/messages": {
+        "get": {
+          "x-lists": true,
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "integer",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ],
+                "default": "desc"
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "run_id",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}/file_batches/{batch_id}/files": {
+        "get": {
+          "x-lists": true,
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store that the file batch belongs to.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "batch_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file batch that the files belong to.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of objects to be returned. Limit can range between 1 and 100, and the\ndefault is 20.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "Sort order by the `created_at` timestamp of the objects. `asc` for ascending order and`desc`\nfor descending order.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `after` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include after=obj_foo in order to fetch the next page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `before` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include before=obj_foo in order to fetch the previous page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "filter",
+              "in": "query",
+              "required": false,
+              "description": "Filter by file status. One of `in_progress`, `completed`, `failed`, `cancelled`.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "in_progress",
+                  "completed",
+                  "failed",
+                  "cancelled"
+                ]
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}/files": {
+        "get": {
+          "x-lists": true,
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store that the files belong to.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of objects to be returned. Limit can range between 1 and 100, and the\ndefault is 20.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "Sort order by the `created_at` timestamp of the objects. `asc` for ascending order and`desc`\nfor descending order.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `after` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include after=obj_foo in order to fetch the next page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `before` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include before=obj_foo in order to fetch the previous page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "filter",
+              "in": "query",
+              "required": false,
+              "description": "Filter by file status. One of `in_progress`, `completed`, `failed`, `cancelled`.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "in_progress",
+                  "completed",
+                  "failed",
+                  "cancelled"
+                ]
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store for which to create a File.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores": {
+        "get": {
+          "x-lists": true,
+          "parameters": [
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of objects to be returned. Limit can range between 1 and 100, and the\ndefault is 20.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "Sort order by the `created_at` timestamp of the objects. `asc` for ascending order and`desc`\nfor descending order.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `after` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include after=obj_foo in order to fetch the next page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `before` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include before=obj_foo in order to fetch the previous page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": null
+        }
+      },
+      "/batches": {
+        "post": {
+          "parameters": [
+            {
+              "name": "accept",
+              "in": "header",
+              "required": true,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "application/json"
+                ]
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "name": "accept",
+              "in": "header",
+              "required": true,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "application/json"
+                ]
+              }
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `after` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include after=obj_foo in order to fetch the next page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of objects to be returned. Limit can range between 1 and 100, and the\ndefault is 20.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/batches/{batch_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "accept",
+              "in": "header",
+              "required": true,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "application/json"
+                ]
+              }
+            },
+            {
+              "name": "batch_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the batch to retrieve.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/batches/{batch_id}/cancel": {
+        "post": {
+          "parameters": [
+            {
+              "name": "accept",
+              "in": "header",
+              "required": true,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "application/json"
+                ]
+              }
+            },
+            {
+              "name": "batch_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the batch to cancel.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/containers": {
+        "get": {
+          "parameters": [
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of objects to be returned. Limit can range between 1 and 100, and the\ndefault is 20.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "Sort order by the `created_at` timestamp of the objects. `asc` for ascending order and`desc`\nfor descending order.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `after` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include after=obj_foo in order to fetch the next page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `before` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include before=obj_foo in order to fetch the previous page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": null
+        }
+      },
+      "/containers/{container_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "container_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the container to retrieve.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "container_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the container to delete.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/containers/{container_id}/files": {
+        "get": {
+          "parameters": [
+            {
+              "name": "container_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the container to list files from.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of objects to be returned. Limit can range between 1 and 100, and the\ndefault is 20.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "Sort order by the `created_at` timestamp of the objects. `asc` for ascending order and`desc`\nfor descending order.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `after` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include after=obj_foo in order to fetch the next page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `before` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include before=obj_foo in order to fetch the previous page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "container_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the container to create a file in.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/containers/{container_id}/files/{file_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "container_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the container.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file to retrieve.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "container_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the container.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file to delete.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/containers/{container_id}/files/{file_id}/content": {
+        "get": {
+          "parameters": [
+            {
+              "name": "container_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the container.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file to retrieve content from.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/conversations": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/conversations/{conversation_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "conversation_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the conversation to retrieve.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "conversation_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the conversation to update.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "conversation_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the conversation to delete.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/conversations/{conversation_id}/items": {
+        "get": {
+          "parameters": [
+            {
+              "name": "conversation_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the conversation to list items for.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of objects to be returned. Limit can range between 1 and 100, and the default is 20.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "The order to return the input items in. Default is `desc`.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "An item ID to list items after, used in pagination.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "include",
+              "in": "query",
+              "required": false,
+              "description": "Specify additional output data to include in the model response.",
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/OpenAI.IncludeEnum"
+                }
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "conversation_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the conversation to add the item to.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "include",
+              "in": "query",
+              "required": false,
+              "description": "Additional fields to include in the response.",
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/OpenAI.IncludeEnum"
+                }
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/conversations/{conversation_id}/items/{item_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "conversation_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the conversation that contains the item.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "item_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the item to retrieve.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "include",
+              "in": "query",
+              "required": false,
+              "description": "Additional fields to include in the response.",
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/OpenAI.IncludeEnum"
+                }
+              },
+              "explode": false
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "conversation_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the conversation that contains the item.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "item_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the item to delete.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/embeddings": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/evals": {
+        "get": {
+          "parameters": [
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "Identifier for the last eval from the previous pagination request.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of evals to be returned in a single pagination response.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "Sort order for evals by timestamp. Use `asc` for ascending order or\n`desc` for descending order.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ],
+                "default": "asc"
+              },
+              "explode": false
+            },
+            {
+              "name": "order_by",
+              "in": "query",
+              "required": false,
+              "description": "Evals can be ordered by creation time or last updated time. Use\n`created_at` for creation time or `updated_at` for last updated\ntime.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "created_at",
+                  "updated_at"
+                ],
+                "default": "created_at"
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": null
+        }
+      },
+      "/evals/{eval_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/evals/{eval_id}/runs": {
+        "get": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ],
+                "default": "asc"
+              },
+              "explode": false
+            },
+            {
+              "name": "status",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "queued",
+                  "in_progress",
+                  "completed",
+                  "canceled",
+                  "failed"
+                ]
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/evals/{eval_id}/runs/{run_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/evals/{eval_id}/runs/{run_id}/output_items": {
+        "get": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "status",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "fail",
+                  "pass"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ],
+                "default": "asc"
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/evals/{eval_id}/runs/{run_id}/output_items/{output_item_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "eval_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "output_item_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/files/{file_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file to use for this request.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file to use for this request.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/files/{file_id}/content": {
+        "get": {
+          "parameters": [
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file to use for this request.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/fine_tuning/alpha/graders/run": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/fine_tuning/alpha/graders/validate": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/fine_tuning/checkpoints/{fine_tuned_model_checkpoint}/permissions": {
+        "get": {
+          "parameters": [
+            {
+              "name": "fine_tuned_model_checkpoint",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuned model checkpoint to get permissions for.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "project_id",
+              "in": "query",
+              "required": false,
+              "description": "The ID of the project to get permissions for.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "Identifier for the last permission ID from the previous pagination request.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "Number of permissions to retrieve.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 10
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "The order in which to retrieve permissions.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "ascending",
+                  "descending"
+                ],
+                "default": "descending"
+              },
+              "explode": false
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "fine_tuned_model_checkpoint",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuned model checkpoint to create a permission for.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/fine_tuning/checkpoints/{fine_tuned_model_checkpoint}/permissions/{permission_id}": {
+        "delete": {
+          "parameters": [
+            {
+              "name": "fine_tuned_model_checkpoint",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuned model checkpoint to delete a permission for.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "permission_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuned model checkpoint permission to delete.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/fine_tuning/jobs": {
+        "post": {
+          "parameters": null
+        },
+        "get": {
+          "parameters": [
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "Identifier for the last job from the previous pagination request.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "Number of fine-tuning jobs to retrieve.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/fine_tuning/jobs/{fine_tuning_job_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "fine_tuning_job_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuning job.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/fine_tuning/jobs/{fine_tuning_job_id}/cancel": {
+        "post": {
+          "parameters": [
+            {
+              "name": "fine_tuning_job_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuning job to cancel.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/fine_tuning/jobs/{fine_tuning_job_id}/checkpoints": {
+        "get": {
+          "parameters": [
+            {
+              "name": "fine_tuning_job_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuning job to get checkpoints for.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "Identifier for the last checkpoint ID from the previous pagination request.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "Number of checkpoints to retrieve.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 10
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/fine_tuning/jobs/{fine_tuning_job_id}/checkpoints/{fine_tuning_checkpoint_id}/copy": {
+        "post": {
+          "parameters": [
+            {
+              "name": "aoai-copy-ft-checkpoints",
+              "in": "header",
+              "required": true,
+              "description": "Enables access to checkpoint copy operations for models, an AOAI preview feature.\nThis feature requires the 'aoai-copy-ft-checkpoints' header to be set to 'preview'.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "preview"
+                ]
+              }
+            },
+            {
+              "name": "accept",
+              "in": "header",
+              "required": true,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "application/json"
+                ]
+              }
+            },
+            {
+              "name": "fine_tuning_job_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "fine_tuning_checkpoint_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "name": "aoai-copy-ft-checkpoints",
+              "in": "header",
+              "required": true,
+              "description": "Enables access to checkpoint copy operations for models, an AOAI preview feature.\nThis feature requires the 'aoai-copy-ft-checkpoints' header to be set to 'preview'.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "preview"
+                ]
+              }
+            },
+            {
+              "name": "accept",
+              "in": "header",
+              "required": true,
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "application/json"
+                ]
+              }
+            },
+            {
+              "name": "fine_tuning_job_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "fine_tuning_checkpoint_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/fine_tuning/jobs/{fine_tuning_job_id}/events": {
+        "get": {
+          "parameters": [
+            {
+              "name": "fine_tuning_job_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuning job to get events for.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "Identifier for the last event from the previous pagination request.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "Number of events to retrieve.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/fine_tuning/jobs/{fine_tuning_job_id}/pause": {
+        "post": {
+          "parameters": [
+            {
+              "name": "fine_tuning_job_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuning job to pause.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/fine_tuning/jobs/{fine_tuning_job_id}/resume": {
+        "post": {
+          "parameters": [
+            {
+              "name": "fine_tuning_job_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the fine-tuning job to resume.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/models": {
+        "get": {
+          "parameters": null
+        }
+      },
+      "/models/{model}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "model",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the model to use for this request.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "model",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the model to delete.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/realtime/calls": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/realtime/calls/{call_id}/accept": {
+        "post": {
+          "parameters": [
+            {
+              "name": "call_id",
+              "in": "path",
+              "required": true,
+              "description": "The identifier for the call provided in the realtime.call.incoming webhook.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/realtime/calls/{call_id}/hangup": {
+        "post": {
+          "parameters": [
+            {
+              "name": "call_id",
+              "in": "path",
+              "required": true,
+              "description": "The identifier for the call.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/realtime/calls/{call_id}/refer": {
+        "post": {
+          "parameters": [
+            {
+              "name": "call_id",
+              "in": "path",
+              "required": true,
+              "description": "The identifier for the call provided in the realtime.call.incoming webhook.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/realtime/calls/{call_id}/reject": {
+        "post": {
+          "parameters": [
+            {
+              "name": "call_id",
+              "in": "path",
+              "required": true,
+              "description": "The identifier for the call provided in the realtime.call.incoming webhook.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/realtime/client_secrets": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/realtime/sessions": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/realtime/transcription_sessions": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/responses/{response_id}/cancel": {
+        "post": {
+          "parameters": [
+            {
+              "name": "response_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/responses/{response_id}/input_items": {
+        "get": {
+          "parameters": [
+            {
+              "name": "response_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "limit",
+              "in": "query",
+              "required": false,
+              "description": "A limit on the number of objects to be returned. Limit can range between 1 and 100, and the\ndefault is 20.",
+              "schema": {
+                "type": "integer",
+                "format": "int32",
+                "default": 20
+              },
+              "explode": false
+            },
+            {
+              "name": "order",
+              "in": "query",
+              "required": false,
+              "description": "Sort order by the `created_at` timestamp of the objects. `asc` for ascending order and`desc`\nfor descending order.",
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "asc",
+                  "desc"
+                ]
+              },
+              "explode": false
+            },
+            {
+              "name": "after",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `after` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include after=obj_foo in order to fetch the next page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            },
+            {
+              "name": "before",
+              "in": "query",
+              "required": false,
+              "description": "A cursor for use in pagination. `before` is an object ID that defines your place in the list.\nFor instance, if you make a list request and receive 100 objects, ending with obj_foo, your\nsubsequent call can include before=obj_foo in order to fetch the previous page of the list.",
+              "schema": {
+                "type": "string"
+              },
+              "explode": false
+            }
+          ]
+        }
+      },
+      "/threads": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/threads/runs": {
+        "post": {
+          "parameters": null
+        }
+      },
+      "/threads/{thread_id}": {
+        "delete": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/threads/{thread_id}/messages/{message_id}": {
+        "delete": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "message_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "get": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "message_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "message_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/threads/{thread_id}/runs/{run_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/threads/{thread_id}/runs/{run_id}/cancel": {
+        "post": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/threads/{thread_id}/runs/{run_id}/steps/{step_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "step_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/threads/{thread_id}/runs/{run_id}/submit_tool_outputs": {
+        "post": {
+          "parameters": [
+            {
+              "name": "thread_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "run_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store to retrieve.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store to modify.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store to delete.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}/file_batches": {
+        "post": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store for which to create a file batch.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}/file_batches/{batch_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store that the file batch belongs to.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "batch_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file batch being retrieved.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}/file_batches/{batch_id}/cancel": {
+        "post": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store that the file batch belongs to.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "batch_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file batch to cancel.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}/files/{file_id}": {
+        "get": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store that the file belongs to.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file being retrieved.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "post": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        },
+        "delete": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store that the file belongs to.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file to delete.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}/files/{file_id}/content": {
+        "get": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store to search.",
+              "schema": {
+                "type": "string"
+              }
+            },
+            {
+              "name": "file_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the file to retrieve content for.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "/vector_stores/{vector_store_id}/search": {
+        "post": {
+          "parameters": [
+            {
+              "name": "vector_store_id",
+              "in": "path",
+              "required": true,
+              "description": "The ID of the vector store to search.",
+              "schema": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "components": {
+      "schemas": {
+        "CreateChatCompletionResponse": {
+          "type": "object",
+          "required": [
+            "id",
+            "choices",
+            "created",
+            "model",
+            "object"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "A unique identifier for the chat completion."
+            },
+            "choices": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/OpenAI.CreateChatCompletionResponseChoices"
+              },
+              "description": "A list of chat completion choices. Can be more than one if `n` is greater than 1."
+            },
+            "created": {
+              "type": "integer",
+              "format": "unixtime",
+              "description": "The Unix timestamp (in seconds) of when the chat completion was created."
+            },
+            "model": {
+              "type": "string",
+              "description": "The model used for the chat completion."
+            },
+            "system_fingerprint": {
+              "type": "string",
+              "description": "This fingerprint represents the backend configuration that the model runs with.\n  Can be used in conjunction with the `seed` request parameter to understand when backend changes have been made that might impact determinism.",
+              "deprecated": true
+            },
+            "object": {
+              "type": "string",
+              "enum": [
+                "chat.completion"
+              ],
+              "description": "The object type, which is always `chat.completion`.",
+              "x-stainless-const": true
+            },
+            "usage": {
+              "$ref": "#/components/schemas/OpenAI.CompletionUsage"
+            },
+            "prompt_filter_results": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "prompt_index": {
+                    "type": "integer",
+                    "format": "int32",
+                    "description": "The index of the input prompt that this content filter result corresponds to."
+                  },
+                  "content_filter_results": {
+                    "allOf": [
+                      {
+                        "$ref": "#/components/schemas/AzureContentFilterResultForPrompt"
+                      }
+                    ],
+                    "description": "The content filter results associated with the indexed input prompt."
+                  }
+                },
+                "required": [
+                  "prompt_index",
+                  "content_filter_results"
+                ]
+              }
+            }
+          }
+        },
+        "CreateChatCompletionStreamResponse": {
+          "type": "object",
+          "required": [
+            "id",
+            "choices",
+            "created",
+            "model",
+            "object"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "A unique identifier for the chat completion. Each chunk has the same ID."
+            },
+            "choices": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/OpenAI.CreateChatCompletionStreamResponseChoices"
+              },
+              "description": "A list of chat completion choices. Can contain more than one elements if `n` is greater than 1. Can also be empty for the\n  last chunk if you set `stream_options: {\"include_usage\": true}`."
+            },
+            "created": {
+              "type": "integer",
+              "format": "unixtime",
+              "description": "The Unix timestamp (in seconds) of when the chat completion was created. Each chunk has the same timestamp."
+            },
+            "model": {
+              "type": "string",
+              "description": "The model to generate the completion."
+            },
+            "system_fingerprint": {
+              "type": "string",
+              "description": "This fingerprint represents the backend configuration that the model runs with.\n  Can be used in conjunction with the `seed` request parameter to understand when backend changes have been made that might impact determinism.",
+              "deprecated": true
+            },
+            "object": {
+              "type": "string",
+              "enum": [
+                "chat.completion.chunk"
+              ],
+              "description": "The object type, which is always `chat.completion.chunk`.",
+              "x-stainless-const": true
+            },
+            "usage": {
+              "allOf": [
+                {
+                  "$ref": "#/components/schemas/OpenAI.CompletionUsage"
+                }
+              ],
+              "description": "An optional field that will only be present when you set\n  `stream_options: {\"include_usage\": true}` in your request. When present, it\n  contains a null value **except for the last chunk** which contains the\n  token usage statistics for the entire request.\n*NOTE:** If the stream is interrupted or cancelled, you may not\n  receive the final usage chunk which contains the total token usage for\n  the request."
+            },
+            "delta": {
+              "$ref": "#/components/schemas/OpenAI.ChatCompletionStreamResponseDelta"
+            },
+            "content_filter_results": {
+              "$ref": "#/components/schemas/AzureContentFilterResultForChoice"
+            }
+          }
+        },
+        "CreateCompletionResponse": {
+          "type": "object",
+          "required": [
+            "id",
+            "choices",
+            "created",
+            "model",
+            "object"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "A unique identifier for the completion."
+            },
+            "choices": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/OpenAI.CreateCompletionResponseChoices"
+              },
+              "description": "The list of completion choices the model generated for the input prompt."
+            },
+            "created": {
+              "type": "integer",
+              "format": "unixtime",
+              "description": "The Unix timestamp (in seconds) of when the completion was created."
+            },
+            "model": {
+              "type": "string",
+              "description": "The model used for completion."
+            },
+            "system_fingerprint": {
+              "type": "string",
+              "description": "This fingerprint represents the backend configuration that the model runs with.\n  Can be used in conjunction with the `seed` request parameter to understand when backend changes have been made that might impact determinism."
+            },
+            "object": {
+              "type": "string",
+              "enum": [
+                "text_completion"
+              ],
+              "description": "The object type, which is always \"text_completion\"",
+              "x-stainless-const": true
+            },
+            "usage": {
+              "$ref": "#/components/schemas/OpenAI.CompletionUsage"
+            },
+            "prompt_filter_results": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/AzureContentFilterResultForPrompt"
+              }
+            }
+          }
+        },
+        "ErrorDetail": {
+          "type": "object",
+          "properties": {
+            "code": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "message": {
+              "type": "string"
+            },
+            "param": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": {
+              "type": "string"
+            },
+            "inner_error": {}
+          },
+          "required": [
+            "code",
+            "message"
+          ]
+        },
+        "OpenAI.CreateFileRequest": {
+          "properties": {
+            "file": {
+              "type": "string",
+              "format": "binary"
+            }
+          },
+          "required": [
+            "file",
+            "purpose"
+          ]
+        },
+        "OpenAI.CreateContainerFileBody": {
+          "properties": {
+            "file": {
+              "type": "string",
+              "format": "binary"
+            }
+          }
+        },
+        "OpenAI.FineTuningJob": {
+          "properties": {
+            "finished_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "estimated_finish": {
+              "anyOf": null,
+              "nullable": true
+            }
+          }
+        },
+        "OpenAI.MessageObject": {
+          "properties": {
+            "completed_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "incomplete_at": {
+              "anyOf": null,
+              "nullable": true
+            }
+          }
+        },
+        "OpenAI.Response": {
+          "properties": {
+            "completed_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "store": {
+              "type": "boolean"
+            }
+          }
+        },
+        "OpenAI.RunObject": {
+          "properties": {
+            "expires_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "started_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "cancelled_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "failed_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "completed_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "instructions": {
+              "nullable": true
+            }
+          }
+        },
+        "OpenAI.RunStepObject": {
+          "properties": {
+            "expired_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "cancelled_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "failed_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "completed_at": {
+              "anyOf": null,
+              "nullable": true
+            }
+          }
+        },
+        "OpenAI.VectorStoreObject": {
+          "properties": {
+            "expires_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "last_active_at": {
+              "anyOf": null,
+              "nullable": true
+            },
+            "last_used_at": {
+              "type": "integer",
+              "format": "unixTimestamp",
+              "nullable": true
+            }
+          }
+        },
+        "OpenAI.ResponseAudioDeltaEvent": {
+          "properties": {
+            "response_id": {
+              "type": "string"
+            }
+          }
+        },
+        "OpenAI.ResponseAudioDoneEvent": {
+          "properties": {
+            "response_id": {
+              "type": "string"
+            }
+          }
+        },
+        "OpenAI.ResponseAudioTranscriptDeltaEvent": {
+          "properties": {
+            "response_id": {
+              "type": "string"
+            }
+          }
+        },
+        "OpenAI.ResponseAudioTranscriptDoneEvent": {
+          "properties": {
+            "response_id": {
+              "type": "string"
+            }
+          }
+        },
+        "OpenAI.EvalRun": {
+          "properties": {
+            "per_model_usage": {
+              "nullable": true
+            },
+            "error": {
+              "$ref": null,
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/OpenAI.EvalApiError"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "operations": {
+    "POST /evals/{eval_id}/runs/{run_id}": "cancel",
+    "POST /fine_tuning/jobs/{fine_tuning_job_id}/checkpoints/{fine_tuning_checkpoint_id}/copy": "create"
+  }
+}

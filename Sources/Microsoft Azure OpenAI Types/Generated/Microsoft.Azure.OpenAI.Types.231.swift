@@ -1,0 +1,31 @@
+public import JSON
+public import JSON_Macros
+public import Microsoft_Azure_OpenAI_Types_1
+
+extension Microsoft.Azure.OpenAI {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct RunStepDetailsToolCallsCodeOutputImageObject: Hashable, Sendable, JSON.Coded {
+        public let type: Microsoft.Azure.OpenAI.RunStepDetailsToolCallsCodeOutputImageObject.TypeValue
+        public var image: Microsoft.Azure.OpenAI.RunStepDetailsToolCallsCodeOutputImageObjectImage
+
+        public init(image: Microsoft.Azure.OpenAI.RunStepDetailsToolCallsCodeOutputImageObjectImage) {
+            self.image = image
+            self.type = .image
+        }
+
+        private init(type: Microsoft.Azure.OpenAI.RunStepDetailsToolCallsCodeOutputImageObject.TypeValue, image: Microsoft.Azure.OpenAI.RunStepDetailsToolCallsCodeOutputImageObjectImage) {
+            self.type = type
+            self.image = image
+        }
+    }
+}
+
+extension Microsoft.Azure.OpenAI.RunStepDetailsToolCallsCodeOutputImageObject.TypeValue {
+    public var description: String { rawValue }
+}
+
+extension Microsoft.Azure.OpenAI.RunStepDetailsToolCallsCodeOutputImageObject {
+    public enum TypeValue: String, Hashable, Sendable, JSON.Coded, CustomStringConvertible {
+        case image
+    }
+}
