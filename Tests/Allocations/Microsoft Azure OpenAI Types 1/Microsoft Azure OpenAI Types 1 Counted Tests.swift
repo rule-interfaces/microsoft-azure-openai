@@ -1,5 +1,6 @@
 #if (os(macOS) || os(Linux)) && !DEBUG
     import Benchmark
+    import Byte
     import Form
     import JSON
     import Microsoft_Azure_OpenAI_Types_1
@@ -32,7 +33,7 @@
         @Test
         func `Reading a choice written in JSON`() {
             let choice = Microsoft.Azure.OpenAI.Alternatives<Bool>(read: { _ in true }, write: { _ in JSON.null })
-            let bytes: [UInt8] = Array("null".utf8)
+            let bytes: [Byte] = "null".utf8.map { Byte($0) }
             Self.record("Microsoft.Azure.OpenAI.Alternatives.parse(_:)", expected: 0) {
                 do throws(JSON.Error) {
                     Benchmark.consume(try choice.parse(bytes.span))
