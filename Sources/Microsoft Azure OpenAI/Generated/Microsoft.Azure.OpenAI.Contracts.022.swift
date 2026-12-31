@@ -105,7 +105,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
 
         public init() {
         }
@@ -113,7 +113,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Req
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
 
         public init() {
         }
@@ -139,7 +139,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -149,7 +149,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Rep
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {

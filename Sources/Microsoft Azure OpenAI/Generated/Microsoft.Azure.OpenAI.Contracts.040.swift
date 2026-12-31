@@ -158,7 +158,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.FileBatches {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.FileBatches.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -168,7 +168,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.FileBatches.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.FileBatches.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -178,7 +178,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.FileBatches.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.FileBatches.Reply {
-    public struct CancelHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CancelHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
