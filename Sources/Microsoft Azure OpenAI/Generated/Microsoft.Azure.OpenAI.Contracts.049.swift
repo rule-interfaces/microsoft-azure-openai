@@ -1,6 +1,6 @@
 public import HTTP
+public import HTTP_Router_Interface
 public import HTTP_Router_Reply
-public import HTTP_Router_Stream
 public import JSON
 public import Microsoft_Azure_OpenAI_Types
 public import Microsoft_Azure_OpenAI_Types_1

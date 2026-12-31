@@ -15,6 +15,7 @@ extension Microsoft.Azure.OpenAI {
         public var delta: Microsoft.Azure.OpenAI.ChatCompletionStreamResponseDelta?
         public var contentFilterResults: Microsoft.Azure.OpenAI.ContentFilterResultForChoice?
 
+        @inline(never)
         public init(
             id: String,
             choices: [Microsoft.Azure.OpenAI.CreateChatCompletionStreamResponseChoices],

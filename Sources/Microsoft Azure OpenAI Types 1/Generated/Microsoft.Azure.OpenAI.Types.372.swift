@@ -5,7 +5,7 @@ import JSON_IETF_RFC_3986
 public import JSON_Macros
 
 extension Microsoft.Azure.OpenAI {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct ComputerScreenshotContent: Hashable, Sendable, JSON.Coded {
         public let type: Microsoft.Azure.OpenAI.ComputerScreenshotContent.TypeValue
         public var detail: Microsoft.Azure.OpenAI.ComputerScreenshotContent.Detail

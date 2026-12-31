@@ -1,5 +1,6 @@
 #if (os(macOS) || os(Linux)) && !DEBUG
     import Benchmark
+    import Form
     import Microsoft_Azure_OpenAI
     import Testing
 
@@ -160,6 +161,22 @@
             Self.record("MicrosoftAzureOpenAIContracts.API.VectorStores.Update.route", expected: 2) { Benchmark.consume(MicrosoftAzureOpenAIContracts.API.VectorStores.Update.route) }
             Self.record("MicrosoftAzureOpenAIContracts.API.VectorStores.Delete.route", expected: 2) { Benchmark.consume(MicrosoftAzureOpenAIContracts.API.VectorStores.Delete.route) }
             Self.record("MicrosoftAzureOpenAIContracts.API.VectorStores.Search.route", expected: 3) { Benchmark.consume(MicrosoftAzureOpenAIContracts.API.VectorStores.Search.route) }
+            Self.record("Microsoft.Azure.OpenAI.Joined.Fields.shape", expected: 2) { Benchmark.consume(Microsoft.Azure.OpenAI.Joined<Swift.Int64>.fields.shape) }
+            do {
+                var trail = Form.Shape.Trail()
+                Self.record("Microsoft.Azure.OpenAI.Joined.Fields.shape(in:)", expected: 2) { Benchmark.consume(Microsoft.Azure.OpenAI.Joined<Swift.Int64>.fields.shape(in: &trail)) }
+            }
+            do {
+                var node = Form.Node.value("1,2")
+                Self.record("Microsoft.Azure.OpenAI.Joined.Fields.parse(_:)", expected: 3) { do { Benchmark.consume(try Microsoft.Azure.OpenAI.Joined<Swift.Int64>.fields.parse(&node)) } catch {} }
+            }
+            do {
+                var node = Form.Node.empty
+                let joined: Microsoft.Azure.OpenAI.Joined<Swift.Int64> = [1, 2]
+                Self.record("Microsoft.Azure.OpenAI.Joined.Fields.serialize(_:into:)", expected: 0) {
+                    do { Benchmark.consume(try Microsoft.Azure.OpenAI.Joined<Swift.Int64>.fields.serialize(joined, into: &node)) } catch {}
+                }
+            }
         }
     }
 #endif

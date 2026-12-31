@@ -93,7 +93,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.FileBatches.Files {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.FileBatches.Files.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {

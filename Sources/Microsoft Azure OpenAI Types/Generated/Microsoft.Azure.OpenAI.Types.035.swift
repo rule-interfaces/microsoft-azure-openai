@@ -25,6 +25,7 @@ extension Microsoft.Azure.OpenAI {
         public var method: Microsoft.Azure.OpenAI.FineTuneMethod?
         public var metadata: JSON?
 
+        @inline(never)
         public init(
             id: String,
             createdAt: Int64,

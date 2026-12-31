@@ -36,7 +36,7 @@ let package = Package(
             branch: "main",
             traits: [.trait(name: "Interface", condition: .when(traits: ["HTTPClient"]))]
         ),
-        .package(url: "https://github.com/rule-codes/json", branch: "main", traits: ["IETF_RFC_3339", "IETF_RFC_3986", "IETF_RFC_4648", "Macros"]),
+        .package(url: "https://github.com/rule-codes/json", branch: "main", traits: ["Decimal", "IETF_RFC_3339", "IETF_RFC_3986", "IETF_RFC_4648", "Macros"]),
         .package(url: "https://github.com/rule-codes/coder", branch: "main", traits: ["Macros"]),
         .package(url: "https://github.com/rule-codes/byte", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-3339", branch: "main"),
@@ -55,6 +55,7 @@ let package = Package(
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "IETF RFC 4648", package: "ietf-rfc-4648"),
                 .product(name: "JSON", package: "json"),
+                .product(name: "JSON Decimal", package: "json"),
                 .product(name: "JSON IETF RFC 3986", package: "json"),
                 .product(name: "JSON IETF RFC 4648", package: "json"),
                 .product(name: "JSON Macros", package: "json"),

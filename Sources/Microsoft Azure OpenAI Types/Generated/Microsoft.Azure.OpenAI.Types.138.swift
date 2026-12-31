@@ -3,7 +3,7 @@ public import JSON_Macros
 public import Microsoft_Azure_OpenAI_Types_1
 
 extension Microsoft.Azure.OpenAI {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct OutputItemCodeInterpreterToolCall: Hashable, Sendable, JSON.Coded {
         public let type: Microsoft.Azure.OpenAI.OutputItemCodeInterpreterToolCall.TypeValue
         public var id: String

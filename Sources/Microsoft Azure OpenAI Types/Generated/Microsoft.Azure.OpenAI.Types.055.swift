@@ -3,7 +3,7 @@ public import JSON_Macros
 public import Microsoft_Azure_OpenAI_Types_1
 
 extension Microsoft.Azure.OpenAI {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct RunStepObject: Hashable, Sendable, JSON.Coded {
         public var id: String
         public let object: Microsoft.Azure.OpenAI.RunStepObject.Object

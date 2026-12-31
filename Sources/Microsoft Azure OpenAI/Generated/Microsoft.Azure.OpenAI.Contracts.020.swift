@@ -163,7 +163,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Checkpoints.Permissions {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Checkpoints.Permissions.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -173,7 +173,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Checkpoints.Permissions.R
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Checkpoints.Permissions.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -183,7 +183,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Checkpoints.Permissions.R
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Checkpoints.Permissions.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {

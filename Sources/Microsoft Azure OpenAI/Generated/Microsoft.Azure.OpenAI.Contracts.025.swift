@@ -248,7 +248,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -258,7 +258,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -268,7 +268,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -278,7 +278,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
-    public struct CancelHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CancelHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -288,7 +288,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
-    public struct PauseHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct PauseHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -298,7 +298,7 @@ extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Reply {
-    public struct ResumeHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ResumeHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {

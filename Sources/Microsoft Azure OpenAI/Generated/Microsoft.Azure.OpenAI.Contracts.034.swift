@@ -297,7 +297,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -343,6 +343,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
         public var maxOutputTokens: Int64?
         public var contentFilters: [Microsoft.Azure.OpenAI.ContentFilterForResponsesAPI]?
 
+        @inline(never)
         public init(
             id: String,
             createdAt: Int64,
@@ -485,7 +486,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -531,6 +532,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
         public var maxOutputTokens: Int64?
         public var contentFilters: [Microsoft.Azure.OpenAI.ContentFilterForResponsesAPI]?
 
+        @inline(never)
         public init(
             id: String,
             createdAt: Int64,
@@ -673,7 +675,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -704,7 +706,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
-    public struct CancelHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CancelHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -750,6 +752,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply {
         public var maxOutputTokens: Int64?
         public var contentFilters: [Microsoft.Azure.OpenAI.ContentFilterForResponsesAPI]?
 
+        @inline(never)
         public init(
             id: String,
             createdAt: Int64,
@@ -942,7 +945,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Request.Create.ToolChoice 
                 if json.isString && [.string("none"), .string("auto"), .string("required")].contains(json) {
                     return .choice(try MicrosoftAzureOpenAIContracts.API.Responses.Request.Create.ToolChoice.Choice.coder.parse(json: json))
                 }
-                if true { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
+                if json.isObject { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
                 return .other(json)
             },
             write: { (value: Self) throws(JSON.Error) in
@@ -1087,7 +1090,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply.Create.ToolChoice {
                 if json.isString && [.string("none"), .string("auto"), .string("required")].contains(json) {
                     return .choice(try MicrosoftAzureOpenAIContracts.API.Responses.Reply.Create.ToolChoice.Choice.coder.parse(json: json))
                 }
-                if true { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
+                if json.isObject { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
                 return .other(json)
             },
             write: { (value: Self) throws(JSON.Error) in
@@ -1310,7 +1313,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply.Get.ToolChoice {
                 if json.isString && [.string("none"), .string("auto"), .string("required")].contains(json) {
                     return .choice(try MicrosoftAzureOpenAIContracts.API.Responses.Reply.Get.ToolChoice.Choice.coder.parse(json: json))
                 }
-                if true { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
+                if json.isObject { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
                 return .other(json)
             },
             write: { (value: Self) throws(JSON.Error) in
@@ -1587,7 +1590,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.Reply.Cancel.ToolChoice {
                 if json.isString && [.string("none"), .string("auto"), .string("required")].contains(json) {
                     return .choice(try MicrosoftAzureOpenAIContracts.API.Responses.Reply.Cancel.ToolChoice.Choice.coder.parse(json: json))
                 }
-                if true { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
+                if json.isObject { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
                 return .other(json)
             },
             write: { (value: Self) throws(JSON.Error) in

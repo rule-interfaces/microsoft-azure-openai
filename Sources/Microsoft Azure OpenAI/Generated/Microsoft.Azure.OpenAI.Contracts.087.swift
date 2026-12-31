@@ -28,10 +28,14 @@ extension Microsoft.Azure.OpenAI.Path.Conversation.Items {
     }
 
     public func create(
-        _ query: MicrosoftAzureOpenAIContracts.API.Conversations.Items.Request.CreateQuery,
-        _ request: MicrosoftAzureOpenAIContracts.API.Conversations.Items.Request.Create
+        items: [Microsoft.Azure.OpenAI.InputItem],
+        include: Microsoft.Azure.OpenAI.Joined<String>? = nil
     ) async throws(Microsoft.Azure.OpenAI.Failure) -> Microsoft.Azure.OpenAI.ConversationItemList {
-        try await self.contract.conversations.items.create(conversationId: self.conversationId, query, request).body
+        try await self.contract.conversations.items.create(
+            conversationId: self.conversationId,
+            MicrosoftAzureOpenAIContracts.API.Conversations.Items.Request.CreateQuery(include: include),
+            MicrosoftAzureOpenAIContracts.API.Conversations.Items.Request.Create(items: items)
+        ).body
     }
 
     public func listReply(
@@ -47,9 +51,13 @@ extension Microsoft.Azure.OpenAI.Path.Conversation.Items {
     }
 
     public func createReply(
-        _ query: MicrosoftAzureOpenAIContracts.API.Conversations.Items.Request.CreateQuery,
-        _ request: MicrosoftAzureOpenAIContracts.API.Conversations.Items.Request.Create
+        items: [Microsoft.Azure.OpenAI.InputItem],
+        include: Microsoft.Azure.OpenAI.Joined<String>? = nil
     ) async throws(Microsoft.Azure.OpenAI.Failure) -> HTTP.Reply.Message<MicrosoftAzureOpenAIContracts.API.Conversations.Items.Reply.CreateHeaders, Microsoft.Azure.OpenAI.ConversationItemList> {
-        try await self.contract.conversations.items.create(conversationId: self.conversationId, query, request)
+        try await self.contract.conversations.items.create(
+            conversationId: self.conversationId,
+            MicrosoftAzureOpenAIContracts.API.Conversations.Items.Request.CreateQuery(include: include),
+            MicrosoftAzureOpenAIContracts.API.Conversations.Items.Request.Create(items: items)
+        )
     }
 }

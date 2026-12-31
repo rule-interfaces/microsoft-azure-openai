@@ -78,7 +78,7 @@ extension MicrosoftAzureOpenAIContracts.API.Responses.InputItems {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Responses.InputItems.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {

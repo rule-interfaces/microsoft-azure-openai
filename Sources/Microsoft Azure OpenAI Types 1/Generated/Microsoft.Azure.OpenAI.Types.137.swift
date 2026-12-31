@@ -13,7 +13,7 @@ extension Microsoft.Azure.OpenAI {
 }
 
 extension Microsoft.Azure.OpenAI {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct FineTuningJobError: Hashable, Sendable, JSON.Coded {
         public var code: String
         public var message: String

@@ -2,7 +2,7 @@ public import JSON
 public import JSON_Macros
 
 extension Microsoft.Azure.OpenAI {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct RunGraderResponseMetadataErrors: Hashable, Sendable, JSON.Coded {
         public var formulaParseError: Bool
         public var sampleParseError: Bool

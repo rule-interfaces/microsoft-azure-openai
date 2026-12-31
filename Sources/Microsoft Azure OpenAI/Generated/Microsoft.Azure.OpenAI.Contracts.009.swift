@@ -154,7 +154,7 @@ extension MicrosoftAzureOpenAIContracts.API.Conversations.Request {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Conversations.Request {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Update: Hashable, Sendable, JSON.Coded {
         public var metadata: JSON?
 

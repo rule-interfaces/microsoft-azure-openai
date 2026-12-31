@@ -285,7 +285,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -295,7 +295,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -305,7 +305,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -315,7 +315,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
-    public struct UpdateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct UpdateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -325,7 +325,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -335,7 +335,7 @@ extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.VectorStores.Reply {
-    public struct SearchHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct SearchHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {

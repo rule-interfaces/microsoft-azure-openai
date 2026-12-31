@@ -9,6 +9,7 @@ extension Microsoft.Azure.OpenAI {
         public var response: Microsoft.Azure.OpenAI.Response
         public var sequenceNumber: Int64
 
+        @inline(never)
         public init(response: Microsoft.Azure.OpenAI.Response, sequenceNumber: Int64) {
             self.response = response
             self.sequenceNumber = sequenceNumber

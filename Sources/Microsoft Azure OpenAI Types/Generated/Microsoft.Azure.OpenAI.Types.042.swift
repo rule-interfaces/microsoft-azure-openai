@@ -15,7 +15,7 @@ extension Microsoft.Azure.OpenAI.VoiceIdsOrCustomVoice {
         .init(
             read: { (json: JSON) throws(JSON.Error) in
                 if json.isObject && Microsoft.Azure.OpenAI.has(json, ["id"]) { return .object(try Microsoft.Azure.OpenAI.VoiceIdsOrCustomVoice.Object.coder.parse(json: json)) }
-                if true { return .any(try Microsoft.Azure.OpenAI.VoiceIdsShared.coder.parse(json: json)) }
+                if json.isString { return .any(try Microsoft.Azure.OpenAI.VoiceIdsShared.coder.parse(json: json)) }
                 return .other(json)
             },
             write: { (value: Self) throws(JSON.Error) in

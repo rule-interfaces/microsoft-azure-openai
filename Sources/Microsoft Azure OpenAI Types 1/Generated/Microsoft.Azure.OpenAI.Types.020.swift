@@ -1,4 +1,5 @@
 public import JSON
+public import JSON_Decimal
 public import JSON_Macros
 
 extension Microsoft.Azure.OpenAI {
@@ -9,9 +10,9 @@ extension Microsoft.Azure.OpenAI {
         public var url: String
         public var headers: JSON?
         public var rateLimit: Int32?
-        public var passThreshold: Double?
+        public var passThreshold: JSON.Decimal?
 
-        public init(name: String, url: String, headers: JSON? = nil, rateLimit: Int32? = nil, passThreshold: Double? = nil) {
+        public init(name: String, url: String, headers: JSON? = nil, rateLimit: Int32? = nil, passThreshold: JSON.Decimal? = nil) {
             self.name = name
             self.url = url
             self.headers = headers
@@ -20,7 +21,7 @@ extension Microsoft.Azure.OpenAI {
             self.type = .endpoint
         }
 
-        private init(type: Microsoft.Azure.OpenAI.EvalGraderEndpoint.TypeValue, name: String, url: String, headers: JSON?, rateLimit: Int32?, passThreshold: Double?) {
+        private init(type: Microsoft.Azure.OpenAI.EvalGraderEndpoint.TypeValue, name: String, url: String, headers: JSON?, rateLimit: Int32?, passThreshold: JSON.Decimal?) {
             self.type = type
             self.name = name
             self.url = url

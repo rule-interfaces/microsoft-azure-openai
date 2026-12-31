@@ -212,7 +212,7 @@ extension MicrosoftAzureOpenAIContracts.API.Evals.Runs {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
-    public struct ListHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct ListHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -222,7 +222,7 @@ extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -232,7 +232,7 @@ extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -242,7 +242,7 @@ extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
-    public struct CancelHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CancelHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
@@ -252,7 +252,7 @@ extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Evals.Runs.Reply {
-    public struct DeleteHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct DeleteHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {

@@ -26,11 +26,13 @@ extension Microsoft.Azure.OpenAI.Path.FineTuning.FineTuningJob.FineTuningCheckpo
         ).body
     }
 
-    public func create(
-        _ headers: MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request.CreateHeaders,
-        _ request: MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request.Create
-    ) async throws(Microsoft.Azure.OpenAI.Failure) -> Microsoft.Azure.OpenAI.CopyModelResponse {
-        try await self.contract.fineTuning.jobs.checkpoints.copy.create(fineTuningJobId: self.fineTuningJobId, fineTuningCheckpointId: self.fineTuningCheckpointId, headers, request).body
+    public func create(destinationResourceId: String, region: String) async throws(Microsoft.Azure.OpenAI.Failure) -> Microsoft.Azure.OpenAI.CopyModelResponse {
+        try await self.contract.fineTuning.jobs.checkpoints.copy.create(
+            fineTuningJobId: self.fineTuningJobId,
+            fineTuningCheckpointId: self.fineTuningCheckpointId,
+            MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request.CreateHeaders(),
+            MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request.Create(destinationResourceId: destinationResourceId, region: region)
+        ).body
     }
 
     public func getReply() async throws(Microsoft.Azure.OpenAI.Failure)
@@ -44,11 +46,16 @@ extension Microsoft.Azure.OpenAI.Path.FineTuning.FineTuningJob.FineTuningCheckpo
     }
 
     public func createReply(
-        _ headers: MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request.CreateHeaders,
-        _ request: MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request.Create
+        destinationResourceId: String,
+        region: String
     ) async throws(Microsoft.Azure.OpenAI.Failure)
         -> HTTP.Reply.Message<MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Reply.CreateHeaders, Microsoft.Azure.OpenAI.CopyModelResponse>
     {
-        try await self.contract.fineTuning.jobs.checkpoints.copy.create(fineTuningJobId: self.fineTuningJobId, fineTuningCheckpointId: self.fineTuningCheckpointId, headers, request)
+        try await self.contract.fineTuning.jobs.checkpoints.copy.create(
+            fineTuningJobId: self.fineTuningJobId,
+            fineTuningCheckpointId: self.fineTuningCheckpointId,
+            MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request.CreateHeaders(),
+            MicrosoftAzureOpenAIContracts.API.FineTuning.Jobs.Checkpoints.Copy.Request.Create(destinationResourceId: destinationResourceId, region: region)
+        )
     }
 }

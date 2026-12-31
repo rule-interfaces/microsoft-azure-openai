@@ -13,7 +13,7 @@ extension Microsoft.Azure.OpenAI.EvalItemContent {
     public static var coder: Microsoft.Azure.OpenAI.Alternatives<Self> {
         .init(
             read: { (json: JSON) throws(JSON.Error) in
-                if true { return .any(try Microsoft.Azure.OpenAI.EvalItemContentItem.coder.parse(json: json)) }
+                if json.isString || json.isObject { return .any(try Microsoft.Azure.OpenAI.EvalItemContentItem.coder.parse(json: json)) }
                 if json.isArray { return .list(try JSON.Array(Microsoft.Azure.OpenAI.EvalItemContentItem.coder).parse(json: json)) }
                 return .other(json)
             },

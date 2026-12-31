@@ -40,6 +40,7 @@ extension Microsoft.Azure.OpenAI {
         public var contentFilters: [Microsoft.Azure.OpenAI.ContentFilterForResponsesAPI]?
         public var store: Bool?
 
+        @inline(never)
         public init(
             id: String,
             createdAt: Int64,
@@ -236,7 +237,7 @@ extension Microsoft.Azure.OpenAI.Response.ToolChoice {
                 if json.isString && [.string("none"), .string("auto"), .string("required")].contains(json) {
                     return .choice(try Microsoft.Azure.OpenAI.Response.ToolChoice.Choice.coder.parse(json: json))
                 }
-                if true { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
+                if json.isObject { return .any(try Microsoft.Azure.OpenAI.ToolChoiceParam.coder.parse(json: json)) }
                 return .other(json)
             },
             write: { (value: Self) throws(JSON.Error) in

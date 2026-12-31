@@ -2,7 +2,7 @@ public import JSON
 public import JSON_Macros
 
 extension Microsoft.Azure.OpenAI {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct ItemResourceImageGenToolCall: Hashable, Sendable, JSON.Coded {
         public let type: Microsoft.Azure.OpenAI.ItemResourceImageGenToolCall.TypeValue
         public var id: String

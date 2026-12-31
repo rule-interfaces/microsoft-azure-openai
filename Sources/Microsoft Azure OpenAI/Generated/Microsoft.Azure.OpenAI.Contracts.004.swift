@@ -139,7 +139,7 @@ extension MicrosoftAzureOpenAIContracts.API.Completions {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Completions.Reply {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
