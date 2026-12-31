@@ -46,7 +46,7 @@ extension MicrosoftAzureOpenAIContracts.API.Files.Content {
 }
 
 extension MicrosoftAzureOpenAIContracts.API.Files.Content.Reply {
-    public struct GetHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct GetHeaders: Hashable, HTTP.Header.Record {
         public var apimRequestId: String?
 
         public init(apimRequestId: String? = nil) {
