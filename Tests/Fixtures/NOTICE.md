@@ -2,11 +2,10 @@
 
 `openapi.json` in this folder is the description of the Azure OpenAI v1 API, copied unchanged from
 https://github.com/Azure/azure-rest-api-specs, file
-`specification/ai/data-plane/OpenAI.v1/azure-v1-v1-generated.json`, at commit
-`699b1cecd72ba8c3fb61586603b1225b0abfcb20` (the file last changed on 1 June 2026). It was copied on
-27 December 2026. It is licensed under the MIT Licence, the text of which is in `LICENSE`, unchanged from that
-commit. The file names the licence of https://github.com/openai/openai-openapi; that text is in
-`LICENSE-openai-openapi`.
+`specification/ai/data-plane/OpenAI.v1/azure-v1-v1-generated.json` on `main`. The weekly update (`.github/workflows/update.yml`) copies it again, from the address in `source.json`, so the history of the file says when its copy was made.
+It is licensed under the MIT Licence, the text of which is in `LICENSE`, unchanged from there. The file names the
+licence of https://github.com/openai/openai-openapi; that text is in `LICENSE-openai-openapi`. The update stops
+when either text changes.
 
 The file was not changed by us. What we read differently is in `profile.json`, under `corrections`:
 

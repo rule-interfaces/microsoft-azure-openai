@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Azure/azure-rest-api-specs/main/specification/ai/data-plane/OpenAI.v1/azure-v1-v1-generated.json",
+    "file": "Tests/Fixtures/openapi.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Azure/azure-rest-api-specs/main/LICENSE",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/openai/openai-openapi/master/LICENSE",
+    "file": "Tests/Fixtures/LICENSE-openai-openapi",
+    "unchanged": true
+  }
+]
