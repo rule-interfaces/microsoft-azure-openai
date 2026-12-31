@@ -74,5 +74,18 @@
             #expect(request.headers[.authorization].first?.text == "Bearer t-test")
             #expect(request.headers[try .init("api-key")].isEmpty)
         }
+
+        @Test
+        func `the client keeps the path of the endpoint before that of the resource`() async throws {
+            let request = try await Self.sent { network in
+                try Microsoft.Azure.OpenAI.client(
+                    key: try Microsoft.Azure.OpenAI.Key("k-test"),
+                    endpoint: IETF.RFC.`3986`.URI(unchecked: "https://gateway.example.com/azure/"),
+                    over: network
+                )
+            }
+
+            #expect(request.target.reference == "https://gateway.example.com/azure/openai/v1/chat/completions")
+        }
     }
 #endif

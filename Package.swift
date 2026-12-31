@@ -145,6 +145,12 @@ let package = Package(
             ]
         ),
         .testTarget(
+            name: "Microsoft Azure OpenAI Tests",
+            dependencies: [
+                .target(name: "Microsoft Azure OpenAI")
+            ]
+        ),
+        .testTarget(
             name: "Microsoft Azure OpenAI Test Support Tests",
             dependencies: [
                 .product(name: "Byte", package: "byte"),
