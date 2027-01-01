@@ -1,5 +1,5 @@
+public import Async_Sequence
 public import HTTP
-public import HTTP_Router_Interface
 public import HTTP_Router_Reply
 public import JSON
 public import Microsoft_Azure_OpenAI_Types
@@ -106,7 +106,7 @@ extension Microsoft.Azure.OpenAI.Path.Responses {
         conversation: Microsoft.Azure.OpenAI.ConversationParam? = nil,
         contextManagement: [Microsoft.Azure.OpenAI.ContextManagementParam]? = nil,
         maxOutputTokens: Int64? = nil
-    ) async throws(Microsoft.Azure.OpenAI.Failure) -> HTTP.Stream<Microsoft.Azure.OpenAI.ResponseStreamEvent, Microsoft.Azure.OpenAI.Failure> {
+    ) async throws(Microsoft.Azure.OpenAI.Failure) -> Async.Sequence.Witness<Microsoft.Azure.OpenAI.ResponseStreamEvent, Microsoft.Azure.OpenAI.Failure> {
         try await self.contract.responses.createStream(
             MicrosoftAzureOpenAIContracts.API.Responses.Request.Create(
                 metadata: metadata,

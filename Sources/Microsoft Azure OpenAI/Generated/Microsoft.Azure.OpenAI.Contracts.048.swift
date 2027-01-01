@@ -1,5 +1,5 @@
+public import Async_Sequence
 public import HTTP
-public import HTTP_Router_Interface
 public import HTTP_Router_Reply
 public import JSON
 public import Microsoft_Azure_OpenAI_Types
@@ -124,7 +124,7 @@ extension Microsoft.Azure.OpenAI.Path.Chat.Completions {
         functionCall: MicrosoftAzureOpenAIContracts.API.Chat.Completions.Request.Create.FunctionCall? = nil,
         functions: [Microsoft.Azure.OpenAI.ChatCompletionFunctions]? = nil,
         userSecurityContext: Microsoft.Azure.OpenAI.UserSecurityContext? = nil
-    ) async throws(Microsoft.Azure.OpenAI.Failure) -> HTTP.Stream<Microsoft.Azure.OpenAI.CreateChatCompletionStreamResponse, Microsoft.Azure.OpenAI.Failure> {
+    ) async throws(Microsoft.Azure.OpenAI.Failure) -> Async.Sequence.Witness<Microsoft.Azure.OpenAI.CreateChatCompletionStreamResponse, Microsoft.Azure.OpenAI.Failure> {
         try await self.contract.chat.completions.createStream(
             MicrosoftAzureOpenAIContracts.API.Chat.Completions.Request.Create(
                 messages: messages,

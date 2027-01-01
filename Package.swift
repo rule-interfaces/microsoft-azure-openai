@@ -21,6 +21,7 @@ let package = Package(
         .trait(name: "Generator", description: "Microsoft Azure OpenAI Generator: writes each Generated folder of Sources from the pinned description"),
     ],
     dependencies: [
+        .package(url: "https://github.com/rule-codes/async-sequence", branch: "main"),
         .package(url: "https://github.com/rule-codes/microsoft-azure", branch: "main"),
         .package(url: "https://github.com/rule-codes/interface", branch: "main"),
         .package(url: "https://github.com/rule-codes/http", branch: "main"),
@@ -82,6 +83,7 @@ let package = Package(
         .target(
             name: "Microsoft Azure OpenAI",
             dependencies: [
+                .product(name: "Async Sequence", package: "async-sequence"),
                 .product(name: "Byte", package: "byte"),
                 .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),

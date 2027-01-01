@@ -1,3 +1,4 @@
+public import Async_Sequence
 public import Coder
 import Coder_Macros
 public import Form
@@ -26,7 +27,7 @@ extension MicrosoftAzureOpenAIContracts.API {
             var inputItems: MicrosoftAzureOpenAIContracts.API.Responses.InputItems { get }
             func createStream(
                 _ request: MicrosoftAzureOpenAIContracts.API.Responses.Request.Create
-            ) async throws(Microsoft.Azure.OpenAI.Failure) -> HTTP.Stream<Microsoft.Azure.OpenAI.ResponseStreamEvent, Microsoft.Azure.OpenAI.Failure>
+            ) async throws(Microsoft.Azure.OpenAI.Failure) -> Async.Sequence.Witness<Microsoft.Azure.OpenAI.ResponseStreamEvent, Microsoft.Azure.OpenAI.Failure>
             func create(
                 _ request: MicrosoftAzureOpenAIContracts.API.Responses.Request.Create
             ) async throws(Microsoft.Azure.OpenAI.Failure)
@@ -34,7 +35,7 @@ extension MicrosoftAzureOpenAIContracts.API {
             func getStream(
                 responseId: String,
                 _ query: MicrosoftAzureOpenAIContracts.API.Responses.Request.GetQuery
-            ) async throws(Microsoft.Azure.OpenAI.Failure) -> HTTP.Stream<Microsoft.Azure.OpenAI.ResponseStreamEvent, Microsoft.Azure.OpenAI.Failure>
+            ) async throws(Microsoft.Azure.OpenAI.Failure) -> Async.Sequence.Witness<Microsoft.Azure.OpenAI.ResponseStreamEvent, Microsoft.Azure.OpenAI.Failure>
             func get(
                 responseId: String,
                 _ query: MicrosoftAzureOpenAIContracts.API.Responses.Request.GetQuery

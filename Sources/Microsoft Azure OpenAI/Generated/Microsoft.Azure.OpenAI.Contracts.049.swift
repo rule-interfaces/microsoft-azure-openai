@@ -1,5 +1,5 @@
+public import Async_Sequence
 public import HTTP
-public import HTTP_Router_Interface
 public import HTTP_Router_Reply
 public import JSON
 public import Microsoft_Azure_OpenAI_Types
@@ -76,7 +76,7 @@ extension Microsoft.Azure.OpenAI.Path.Completions {
         topP: Double? = nil,
         user: String? = nil,
         prompt: MicrosoftAzureOpenAIContracts.API.Completions.Request.Create.Prompt? = nil
-    ) async throws(Microsoft.Azure.OpenAI.Failure) -> HTTP.Stream<Microsoft.Azure.OpenAI.CreateCompletionResponse, Microsoft.Azure.OpenAI.Failure> {
+    ) async throws(Microsoft.Azure.OpenAI.Failure) -> Async.Sequence.Witness<Microsoft.Azure.OpenAI.CreateCompletionResponse, Microsoft.Azure.OpenAI.Failure> {
         try await self.contract.completions.createStream(
             MicrosoftAzureOpenAIContracts.API.Completions.Request.Create(
                 model: model,

@@ -1,3 +1,4 @@
+public import Async_Sequence
 import Coder_Macros
 public import Form
 public import Form_Macros
@@ -21,7 +22,7 @@ extension MicrosoftAzureOpenAIContracts.API.Chat {
         public protocol Interface {
             func createStream(
                 _ request: MicrosoftAzureOpenAIContracts.API.Chat.Completions.Request.Create
-            ) async throws(Microsoft.Azure.OpenAI.Failure) -> HTTP.Stream<Microsoft.Azure.OpenAI.CreateChatCompletionStreamResponse, Microsoft.Azure.OpenAI.Failure>
+            ) async throws(Microsoft.Azure.OpenAI.Failure) -> Async.Sequence.Witness<Microsoft.Azure.OpenAI.CreateChatCompletionStreamResponse, Microsoft.Azure.OpenAI.Failure>
             func create(
                 _ request: MicrosoftAzureOpenAIContracts.API.Chat.Completions.Request.Create
             ) async throws(Microsoft.Azure.OpenAI.Failure)

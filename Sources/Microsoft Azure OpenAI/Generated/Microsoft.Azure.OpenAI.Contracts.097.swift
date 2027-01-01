@@ -1,5 +1,5 @@
+public import Async_Sequence
 public import HTTP
-public import HTTP_Router_Interface
 public import HTTP_Router_Reply
 public import Microsoft_Azure_OpenAI_Types
 
@@ -30,7 +30,7 @@ extension Microsoft.Azure.OpenAI.Path.Response {
         include: [String]? = nil,
         startingAfter: Int32? = nil,
         includeObfuscation: Bool? = nil
-    ) async throws(Microsoft.Azure.OpenAI.Failure) -> HTTP.Stream<Microsoft.Azure.OpenAI.ResponseStreamEvent, Microsoft.Azure.OpenAI.Failure> {
+    ) async throws(Microsoft.Azure.OpenAI.Failure) -> Async.Sequence.Witness<Microsoft.Azure.OpenAI.ResponseStreamEvent, Microsoft.Azure.OpenAI.Failure> {
         try await self.contract.responses.getStream(
             responseId: self.responseId,
             MicrosoftAzureOpenAIContracts.API.Responses.Request.GetQuery(include: include, startingAfter: startingAfter, includeObfuscation: includeObfuscation)
