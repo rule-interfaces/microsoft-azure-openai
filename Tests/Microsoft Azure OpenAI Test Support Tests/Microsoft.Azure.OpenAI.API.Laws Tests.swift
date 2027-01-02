@@ -30,7 +30,7 @@ extension `Microsoft.Azure.OpenAI.API.Laws Tests` {
             expiresAfter: .init(seconds: 3_600)
         )
         let request = try Microsoft.Azure.OpenAI.API.router.request(for: .files(.create(create)))
-        let body = String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self)
+        let body = String(decoding: request.content ?? [], as: UTF8.self)
 
         #expect(body.contains(#"name="expires_after[anchor]""#))
         #expect(body.contains(#"name="expires_after[seconds]""#))
@@ -40,7 +40,7 @@ extension `Microsoft.Azure.OpenAI.API.Laws Tests` {
     func `a refusal in Azure's envelope gives its code and message`() throws {
         var response = HTTP.Router.Response(
             status: .notFound,
-            content: #"{"error":{"code":"DeploymentNotFound","message":"No such deployment."}}"#.utf8.map { Byte($0) }
+            content: [Byte](utf8: #"{"error":{"code":"DeploymentNotFound","message":"No such deployment."}}"#)
         )
         let failure = try Microsoft.Azure.OpenAI.Failure.Refusal().parse(&response)
 

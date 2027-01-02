@@ -33,7 +33,7 @@
         @Test
         func `Reading a choice written in JSON`() {
             let choice = Microsoft.Azure.OpenAI.Alternatives<Bool>(read: { _ in true }, write: { _ in JSON.null })
-            let bytes: [Byte] = "null".utf8.map { Byte($0) }
+            let bytes: [Byte] = [Byte](utf8: "null")
             Self.record("Microsoft.Azure.OpenAI.Alternatives.parse(_:)", expected: 0) {
                 do throws(JSON.Error) {
                     Benchmark.consume(try choice.parse(bytes.span))
